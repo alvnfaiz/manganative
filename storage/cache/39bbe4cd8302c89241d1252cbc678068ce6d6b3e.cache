@@ -1,0 +1,2153 @@
+<!DOCTYPE html
+
+
+
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head profile="http://gmpg.org/xfn/11">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  
+	 
+  <meta name="description"
+    content="Komikcast - Tempatnya Baca Komik Online Terlengkap Bahasa Indonesia, Baca Manga Bahasa Indonesia, Baca Online One Piece Bahasa Indonesia, Baca Komik Solo Leveling Bahasa Indonesia, Baca Komik Apotheois Bahasa Indonesia">
+  <meta name="keywords"
+    content="Komikcast, Komikcast me, Komiku, Baca online One Piece, Baca Online Solo Leveling, Baca Online Apotheois, Baca Online Star Martial God Technique, Baca Komik lengkap, Baca Manga, Baca Manhua, Baca Manhwa">
+  <link href="https://komikcast.li/wp-content/themes/KomikCast_v2/style.css" rel="stylesheet" type="text/css" />
+  <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
+  <link rel='stylesheet' href='https://komikcast.li/wp-content/themes/KomikCast_v2/js/owl.carousel.css' type='text/css'
+    media='all' />
+  <script type="text/javascript" src="https://komikcast.li/wp-content/themes/KomikCast_v2/js/jquery.barrating.min.js"></script>
+  <link rel='stylesheet' href='https://komikcast.li/wp-content/themes/KomikCast_v2/style_v1.min.css' type='text/css'
+    media='all' />
+    <link rel='stylesheet' href='https://komikcast.li/wp-content/themes/KomikCast_v2/darkmode.min.css' type='text/css'
+    media='all' />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.min.js"></script>
+<link rel="stylesheet" href="https://komikcast.li/wp-content/themes/KomikCast_v2/css/tooltip.css">
+ 
+
+<!-- End Meta Pixel Code -->
+<link rel="stylesheet" href="https://unpkg.com/swiper@7.4.1/swiper-bundle.min.css"/>
+<script src="https://unpkg.com/swiper@7.4.1/swiper-bundle.min.js"></script>
+<script>
+  const tooltipUrl = "https://komikcast.li/wp-content/themes/KomikCast_v2/tooltip.php"
+  const loaderImg = "https://komikcast.li/wp-content/themes/KomikCast_v2/images/loader.gif"
+</script>
+<style>
+  .darkmode .splide__slide-image:hover > .splide__slide-overlay{
+    display: block;
+    background-color: rgba(0,0,0,.50);
+  }
+  .splide__slide-image:hover > .splide__slide-overlay{
+    display: block;
+    background-color: rgba(0,0,0,.50);
+  }
+
+</style>
+
+  <script type='text/javascript' src='https://komikcast.li/wp-content/themes/KomikCast_v2/js/owl.carousel.js'></script>
+  <link href='https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css' rel='stylesheet' />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="pingback" href="https://komikcast.li/xmlrpc.php" />
+  <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v25.7 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Komikcast - Tempatnya Baca Komik Online Bahasa Indonesia</title>
+	<meta name="description" content="Tempatnya Baca Komik Online Terlengkap Bahasa Indonesia, Tempatnya Baca Manga Bahasa Indonesia, Baca Online One Piece Bahasa Indonesia, Baca Komik Solo Leveling Bahasa Indonesia, Baca Komik Apotheois Bahasa Indonesia" />
+	<link rel="canonical" href="https://komikcast.li/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Komikcast" />
+	<meta property="og:description" content="Tempatnya Baca Komik Online Terlengkap Bahasa Indonesia, Tempatnya Baca Manga Bahasa Indonesia, Baca Online One Piece Bahasa Indonesia, Baca Komik Solo Leveling Bahasa Indonesia, Baca Komik Apotheois Bahasa Indonesia" />
+	<meta property="og:url" content="https://komikcast.li/" />
+	<meta property="og:site_name" content="Komikcast" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://komikcast.li/","url":"https://komikcast.li/","name":"Komikcast - Tempatnya Baca Komik Online Bahasa Indonesia","isPartOf":{"@id":"https://komikcast.li/#website"},"about":{"@id":"https://komikcast.li/#/schema/person/b449c2fd69795c729a141a88067da4bf"},"description":"Tempatnya Baca Komik Online Terlengkap Bahasa Indonesia, Tempatnya Baca Manga Bahasa Indonesia, Baca Online One Piece Bahasa Indonesia, Baca Komik Solo Leveling Bahasa Indonesia, Baca Komik Apotheois Bahasa Indonesia","breadcrumb":{"@id":"https://komikcast.li/#breadcrumb"},"inLanguage":"en-US"},{"@type":"BreadcrumbList","@id":"https://komikcast.li/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://komikcast.li/#website","url":"https://komikcast.li/","name":"Komikcast","description":"Tempatnya Baca Komik Online Bahasa Indonesia","publisher":{"@id":"https://komikcast.li/#/schema/person/b449c2fd69795c729a141a88067da4bf"},"alternateName":"https://komikcast.mom","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://komikcast.li/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":["Person","Organization"],"@id":"https://komikcast.li/#/schema/person/b449c2fd69795c729a141a88067da4bf","name":"Caster09","logo":{"@id":"https://komikcast.li/#/schema/person/image/"},"sameAs":["https://komikcast.io","https://www.facebook.com/komikcast.net/"]}]}</script>
+	<meta name="google-site-verification" content="rY3Yr_l34E-xbos5cJFphd9llHosdcwRrYK5DWqED0o" />
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//komikcast.li' />
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel="alternate" type="application/rss+xml" title="Komikcast &raquo; Feed" href="https://komikcast.li/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Komikcast &raquo; Comments Feed" href="https://komikcast.li/comments/feed/" />
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/komikcast.li\/wp-includes\/js\/wp-emoji-release.min.js"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://komikcast.li/wp-includes/css/dist/block-library/style.min.css' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='linkssc-style-css' href='https://komikcast.li/wp-content/plugins/links-shortcode/links-shortcode.css' type='text/css' media='all' />
+<link rel='stylesheet' id='tukutema-pc-custom-css' href='https://komikcast.li/wp-content/themes/KomikCast_v2/build/157f62ef.css' type='text/css' media='all' />
+<link rel='stylesheet' id='report-style-css' href='https://komikcast.li/wp-content/themes/KomikCast_v2/css/report_v3.css' type='text/css' media='all' />
+<link rel='stylesheet' id='comment-style-css' href='https://komikcast.li/wp-content/themes/KomikCast_v2/css/comment_v2.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://komikcast.li/wp-includes/css/dashicons.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='fontawesome-css' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='komik-redesign-css' href='https://komikcast.li/wp-content/themes/KomikCast_v2/css/komik.redesign.css' type='text/css' media='all' />
+<script type="text/javascript" src="https://komikcast.li/wp-includes/js/jquery/jquery.min.js" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://komikcast.li/wp-includes/js/jquery/jquery-migrate.min.js" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="https://komikcast.li/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://komikcast.li/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.2" />
+<link rel="icon" href="https://komikcast.li/wp-content/uploads/2021/02/cropped-logo-kc-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://komikcast.li/wp-content/uploads/2021/02/cropped-logo-kc-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://komikcast.li/wp-content/uploads/2021/02/cropped-logo-kc-180x180.png" />
+<meta name="msapplication-TileImage" content="https://komikcast.li/wp-content/uploads/2021/02/cropped-logo-kc-270x270.png" />
+</head>
+<script type="text/javascript">
+  $( document ).ready( function () {
+    $( ".shme" ).click( function () {
+      $( ".mm" ).toggleClass( "shwx" );
+    } );
+    $( ".expand" ).click( function () {
+      $( ".megavid" ).toggleClass( "xp" );
+      $( ".pd-expand" ).toggleClass( "sxp" );
+    } );
+    $( ".gnr" ).click( function () {
+      $( ".gnrx" ).toggleClass( "shwgx" );
+    } );
+    $( ".filter" ).click( function () {
+      $( ".advancedsearch" ).toggleClass( "advs" );
+    } );
+
+  } );
+</script>
+
+
+<script type="text/javascript">
+  $( document ).ready( function () {
+
+    //Check to see if the window is top if not then display button
+    $( window ).scroll( function () {
+      if ( $( this ).scrollTop() > 100 ) {
+        $( '.scrollToTop' ).fadeIn();
+      } else {
+        $( '.scrollToTop' ).fadeOut();
+      }
+    } );
+
+    //Click event to scroll to top
+    $( '.scrollToTop' ).click( function () {
+      $( 'html, body' ).animate( {
+        scrollTop: 0
+      }, 800 );
+      return false;
+    } );
+
+  } );
+</script>
+<script>
+  var max_bookmark = 30;
+</script>
+
+
+<body
+  class="home page-template page-template-home page-template-home-php page-id-5 js darkmode"
+  itemscope="itemscope" itemtype="http://schema.org/WebPage">
+  <div class="th">
+    <div id="header-komik" class="centernav bound header">
+        <div class="shme"><span class="dashicons dashicons-menu"></span></div>
+        <header role="banner" itemscope itemtype="http://schema.org/WPHeader">
+            <div itemscope="itemscope" itemtype="http://schema.org/Brand" class="site-branding logox">
+                                        <h1 class="logos">
+                            <a title="Komikcast - Tempatnya Baca Komik Online Bahasa Indonesia" itemprop="url" href="https://komikcast.li/"><img itemprop="logo" src="https://komikcast.li/wp-content/uploads/2023/06/kclogo.png" alt="Komikcast - Tempatnya Baca Komik Online Bahasa Indonesia"><span class="hdl">Komikcast -
+                                    Tempatnya Baca Komik Online Bahasa Indonesia</span></a>
+                        </h1>
+                                    <meta itemprop="name" content="Komikcast - Tempatnya Baca Komik Online Bahasa Indonesia" />
+            </div>
+        </header>
+        <div class="searchx">
+            <form action="https://komikcast.li/" id="form" method="get" itemprop="potentialAction" itemscope itemtype="http://schema.org/SearchAction">
+                <meta itemprop="target" content="https://komikcast.li/?s={query}" />
+                <input id="s" itemprop="query-input" class="search-live" type="text" placeholder="Search..." name="s" autocomplete="off" />
+                <button type="submit" id="submit" class="submit-search-input"><span class="dashicons dashicons-search"></span></button>
+            </form>
+            <div id="search-ajax-result-wrapper" class="hidden">
+                <ul id="search-ajax-result"></ul>
+            </div>
+        </div>
+                    <div id="quickswitcher"> <span class="text">Light/Dark</span> <label class="switch"><input type="checkbox">
+                    <span class="slider round"></span></label></div>
+            </div>
+</div>
+<nav id="main-menu" class="mm ">
+    <div class="centernav">
+        <div class="bound">
+
+            <span itemscope="itemscope" itemtype="http://schema.org/SiteNavigationElement" role="navigation">
+                <ul id="menu-header" class="menu"><li id="menu-item-11" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-11"><a href="https://komikcast.li/" aria-current="page"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-55478" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-55478"><a href="https://komikcast.li/daftar-komik/"><span itemprop="name">Daftar Komik</span></a></li>
+<li id="menu-item-193077" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-193077"><a href="https://komikcast.li/daftar-komik/?status=&#038;type=&#038;orderby=popular"><span itemprop="name">Popular</span></a></li>
+<li id="menu-item-45442" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45442"><a href="https://komikcast.li/project-list/"><span itemprop="name">Project</span></a></li>
+<li id="menu-item-197228" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-197228"><a href="https://komikcast.li/bookmark/"><span itemprop="name">Bookmark</span></a></li>
+<li id="menu-item-346007" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-346007"><a href="https://komikcast.li/history/"><span itemprop="name">History</span></a></li>
+</ul>            </span>
+                            <a class="login-link" itemscope="itemscope" itemtype="http://schema.org/SiteNavigationElement" role="navigation" title="masuk" href="https://komikcast.li/login/">Login/Register</a>
+                    </div>
+    </div>
+</nav>  
+ 
+    
+    
+  <div id="content">
+    <div class="wrapper">
+		<div class="kln"><div class="lmt"><div class="col-md-6" style="bottom: 0; left: 0; right: 0; width:100%; margin:10px 0 auto; text-align:center;" id="bannerhomefooter">
+    <a href="https://menujupenta.site/login">
+         <img style="width:570px;max-height:70px;margin-bottom:2px;" src="https://komikcast.li/wp-content/uploads/2025/06/Anime-Pen.gif">
+    </a>
+    <a href="https://terbangrusia.site/login">
+         <img style="/* float:left; */width:570px;max-height:70px;margin-bottom:2px;" src="https://komikcast.li/wp-content/uploads/2025/06/Anime-Rusia-1.gif">
+    </a>
+    
+</div>
+<div class="col-md-6" style="bottom: 0; left: 0; right: 0; width:100%; margin:10px 0 auto; text-align:center;" id="bannerhomefooter">
+    <a href="https://heylink.cam/gaza88">
+        <img style="width:570px;max-height:70px;margin-bottom:2px;" src="https://komikcast.li/wp-content/uploads/2025/06/Anime-gz88.gif">
+   </a>
+    <a href="https://vpn89.site/ratu">
+         <img style="width:570px;max-height:70px;margin-bottom:2px;" src="https://komikcast.li/wp-content/uploads/2025/06/Anime-r89.gif">
+    </a>
+</div>
+<div class="col-md-6" style="bottom: 0; left: 0; right: 0; width:100%; margin:10px 0 auto; text-align:center;" id="bannerhomefooter">
+    <a href="https://orangarab.fun/777">
+        <img style="width:570px;max-height:70px;margin-bottom:2px;" src="https://komikcast.li/wp-content/uploads/2025/06/Anime-Arab.gif">
+    </a>
+    
+    
+    <a href="https://akseskaiko.cam/login">
+        <img style="/* float:left; */width:570px;max-height:70px;margin-bottom:2px;" src="https://komikcast.li/wp-content/uploads/2025/06/Anime-kai.gif">
+    </a>
+    
+</div>
+
+<div class="col-md-6"
+    style="bottom: 0; left: 0; right: 0; width:100%; margin:10px 0 auto; text-align:center;"
+    id="bannerhomefooter">
+
+
+
+</a><a href="https://t.ly/DEWAN4DMANTAP"><img style="width:575px;max-height:70px;margin-bottom:2px;"
+            src="https://komikcast.li/wp-content/uploads/2025/06/DEPOSIT-BONUS-VCS.gif"></a><a>
+
+
+</a><a href="https://bergurukecina01.com/cn7"><img style="width:575px;max-height:70px;margin-bottom:2px;"
+            src="https://komikcast.li/wp-content/uploads/2025/06/Anime-Cina.gif"></a><a>
+
+
+
+</div></div></div>
+
+<div class="bixbox hothome">
+   <div class="releases">
+      <h3><span>Hot Komik Update</span></h3>
+   </div>
+   <div id="" class="listupd komikinfo">
+         <div class="swiper">
+            <div class="swiper-wrapper">
+                                             <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/the-strongest-dull-princes-secret-battle-for-the-throne/" title="The Strongest Dull Prince’s Secret Battle for the Throne">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manga-bg">
+                Manga            </span>
+            <span class="flag manga-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2022/04/tsd3125612512331-e1650076553692.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">The Strongest Dull Prince’s Secret Battle for the Throne</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/the-strongest-dull-princes-secret-battle-for-the-throne-chapter-40-bahasa-indonesia/">
+                        Ch.40                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">7.20</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                              <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/soul-land-ii/" title="Soul Land II">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manhua-bg">
+                Manhua            </span>
+            <span class="flag manhua-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2017/11/Soul_Land_II.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">Soul Land II</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/soul-land-ii-chapter-425-bahasa-indonesia/">
+                        Ch.425                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">8.5</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                              <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/the-evil-god-descends-i-own-great-hell/" title="The Evil God Descends, I Own Great Hell">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manhua-bg">
+                Manhua            </span>
+            <span class="flag manhua-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2024/09/punya_manhua_yahaha.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">The Evil God Descends, I Own Great Hell</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/the-evil-god-descends-i-own-great-hell-chapter-59-bahasa-indonesia/">
+                        Ch.59                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">7.56</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                              <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/record-of-the-mightiest-lord/" title="Record of The Mightiest Lord">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manhua-bg">
+                Manhua            </span>
+            <span class="flag manhua-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2022/12/mightiest.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">Record of The Mightiest Lord</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/record-of-the-mightiest-lord-chapter-58-bahasa-indonesia/">
+                        Ch.58                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">7.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                              <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/the-king-of-ten-thousand-presence/" title="The King of Ten Thousand Presence (King of All Phases)">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manhua-bg">
+                Manhua            </span>
+            <span class="flag manhua-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2021/08/ar135235226263-e1629770949207.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">The King of Ten Thousand Presence (King of All Phases)</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/the-king-of-ten-thousand-presence-the-king-of-all-phase-chapter-173-bahasa-indonesia/">
+                        Ch.173                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">7.55</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                              <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/solo-max-level-newbie/" title="Solo Max-Level Newbie">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manhwa-bg">
+                Manhwa            </span>
+            <span class="flag manhwa-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2023/11/solomax.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">Solo Max-Level Newbie</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/solo-max-level-newbie-chapter-219-bahasa-indonesia/">
+                        Ch.219                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">7.37</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                              <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/sss-class-suicide-hunter/" title="SSS-Class Suicide Hunter">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manhwa-bg">
+                Manhwa            </span>
+            <span class="flag manhwa-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2022/12/SSSClassSuicideHunteroCover01.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">SSS-Class Suicide Hunter</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/sss-class-suicide-hunter-chapter-148-bahasa-indonesia/">
+                        Ch.148                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">8.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                              <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/one-punch-man/" title="One Punch Man">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manga-bg">
+                Manga            </span>
+            <span class="flag manga-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2025/07/6bOYYKx.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">One Punch Man</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/one-punch-man-chapter-212-new-bahasa-indonesia/">
+                        Ch.212 New                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">8.80</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                              <div class="swiper-slide splide-slide">
+    <a href="https://komikcast.li/komik/guest-gun/" title="Guest Gun">
+        <div class="splide__slide-image">
+            <div class="splide__slide-overlay"></div>
+            <span class="type manhwa-bg">
+                Manhwa            </span>
+            <span class="flag manhwa-bg">
+            </span>
+                        <img width="225px" height="300px" loading="lazy" src="https://komikcast.li/wp-content/uploads/2024/08/Guest-Gun-e1754227274938.jpg?w=225&h=300" css="ts-post-image lazy" style="position: absolute;top: 0;height: 100%; width: 100%;" />
+        </div>
+        <div class="splide__slide-info">
+            <div class="title" style="display:inline-block;width:calc(100%);white-space: nowrap;">Guest Gun</div>
+            <div class="other">
+                                    <div class="chapter" href="https://komikcast.li/chapter/guest-gun-chapter-27-bahasa-indonesia/">
+                        Ch.27                    </div>
+                                <div class="rate">
+                    <div class="rating">
+                        <div class="rating-bungkus">
+                            <div class="rating-bungkus-bintang">
+                                <div class="rating-bintang">
+                                                                                                            <span style="width:80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="numscore">7.70</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>                           </div>
+         </div>
+   </div>
+</div>
+<div class="kln"><div class="lmt"><div class="col-md-6"
+    style="bottom: 0; left: 0; right: 0; width:100%; margin:10px 0 auto; text-align:center;"
+    id="bannerhomefooter">
+
+</a><a href="https://heylink.cam/indo666"><img style="width:575px;max-height:70px;margin-bottom:2px;"
+            src="https://komikcast.li/wp-content/uploads/2025/08/Anime-id666.gif"></a><a>
+
+
+</a><a href="https://mambawinjp.xyz/TopVvip32"><img style="width:575px;max-height:70px;margin-bottom:2px;"
+            src="https://komikcast.li/wp-content/uploads/2025/08/MAMBA11.gif"></a><a>
+
+
+
+</div></div></div><div class="postbody">
+   	
+   <div class="bixbox">
+      <div class="releases">
+         <h3><span>Update Projek Komikcast</span></h3>
+         <a class="vl" href="https://komikcast.li/project-list/">View All</a>
+      </div>
+      <div class="listupd project">
+
+				<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="3793"> <a rel="3793" class="series" href="https://komikcast.li/komik/soul-land-ii/">
+																								<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2017/11/Soul_Land_II.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="3793" href="https://komikcast.li/komik/soul-land-ii/">
+						<h3>Soul Land II</h3>
+					</a>
+					<ul class="Manhua">
+						
+							<li><a href="https://komikcast.li/chapter/soul-land-ii-chapter-425-bahasa-indonesia/">Ch.
+									425</a><span><i>16 minutes ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/soul-land-ii-chapter-424-bahasa-indonesia/">Ch.
+									424</a><span><i>1 day ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/soul-land-ii-chapter-423-bahasa-indonesia/">Ch.
+									423</a><span><i>1 week ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+			<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="412792"> <a rel="412792" class="series" href="https://komikcast.li/komik/the-evil-god-descends-i-own-great-hell/">
+																								<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2024/09/punya_manhua_yahaha.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="412792" href="https://komikcast.li/komik/the-evil-god-descends-i-own-great-hell/">
+						<h3>The Evil God Descends, I Own Great Hell</h3>
+					</a>
+					<ul class="Manhua">
+						
+							<li><a href="https://komikcast.li/chapter/the-evil-god-descends-i-own-great-hell-chapter-59-bahasa-indonesia/">Ch.
+									59</a><span><i>16 minutes ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/the-evil-god-descends-i-own-great-hell-chapter-58-bahasa-indonesia/">Ch.
+									58</a><span><i>1 day ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/the-evil-god-descends-i-own-great-hell-chapter-57-bahasa-indonesia/">Ch.
+									57</a><span><i>2 days ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+			<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="202593"> <a rel="202593" class="series" href="https://komikcast.li/komik/record-of-the-mightiest-lord/">
+																								<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2022/12/mightiest.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="202593" href="https://komikcast.li/komik/record-of-the-mightiest-lord/">
+						<h3>Record of The Mightiest Lord</h3>
+					</a>
+					<ul class="Manhua">
+						
+							<li><a href="https://komikcast.li/chapter/record-of-the-mightiest-lord-chapter-58-bahasa-indonesia/">Ch.
+									58</a><span><i>17 minutes ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/record-of-the-mightiest-lord-chapter-57-bahasa-indonesia/">Ch.
+									57</a><span><i>3 days ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/record-of-the-mightiest-lord-chapter-56-bahasa-indonesia/">Ch.
+									56</a><span><i>4 days ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+			<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="209841"> <a rel="209841" class="series" href="https://komikcast.li/komik/the-king-of-ten-thousand-presence/">
+						<span class="hot">Hot</span>																		<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2021/08/ar135235226263-e1629770949207.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="209841" href="https://komikcast.li/komik/the-king-of-ten-thousand-presence/">
+						<h3>The King of Ten Thousand Presence (King of All Phases)</h3>
+					</a>
+					<ul class="Manhua">
+						
+							<li><a href="https://komikcast.li/chapter/the-king-of-ten-thousand-presence-the-king-of-all-phase-chapter-173-bahasa-indonesia/">Ch.
+									173</a><span><i>18 minutes ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/the-king-of-ten-thousand-presence-the-king-of-all-phase-chapter-172-bahasa-indonesia/">Ch.
+									172</a><span><i>18 minutes ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/the-king-of-ten-thousand-presence-the-king-of-all-phase-chapter-171-bahasa-indonesia/">Ch.
+									171</a><span><i>1 day ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+			<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="393929"> <a rel="393929" class="series" href="https://komikcast.li/komik/guest-gun/">
+																								<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2024/08/Guest-Gun-e1754227274938.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="393929" href="https://komikcast.li/komik/guest-gun/">
+						<h3>Guest Gun</h3>
+					</a>
+					<ul class="Manhwa">
+						
+							<li><a href="https://komikcast.li/chapter/guest-gun-chapter-27-bahasa-indonesia/">Ch.
+									27</a><span><i>2 hours ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/guest-gun-chapter-26-bahasa-indonesia/">Ch.
+									26</a><span><i>1 week ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/guest-gun-chapter-25-bahasa-indonesia/">Ch.
+									25</a><span><i>1 week ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+			<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="285474"> <a rel="285474" class="series" href="https://komikcast.li/komik/youngest-son-of-the-namgung-clan/">
+																								<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/05/Namgung-e1748362142117.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="285474" href="https://komikcast.li/komik/youngest-son-of-the-namgung-clan/">
+						<h3>Youngest Son of the NamGung Clan</h3>
+					</a>
+					<ul class="Manhwa">
+						
+							<li><a href="https://komikcast.li/chapter/youngest-son-of-the-namgung-clan-chapter-90-bahasa-indonesia/">Ch.
+									90</a><span><i>2 hours ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/youngest-son-of-the-namgung-clan-chapter-89-bahasa-indonesia/">Ch.
+									89</a><span><i>2 weeks ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/youngest-son-of-the-namgung-clan-chapter-88-bahasa-indonesia/">Ch.
+									88</a><span><i>2 weeks ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+			<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="201077"> <a rel="201077" class="series" href="https://komikcast.li/komik/seoul-station-druid/">
+						<span class="hot">Hot</span>																		<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/07/druid.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="201077" href="https://komikcast.li/komik/seoul-station-druid/">
+						<h3>Seoul Station Druid</h3>
+					</a>
+					<ul class="Manhwa">
+						
+							<li><a href="https://komikcast.li/chapter/seoul-station-druid-chapter-205-bahasa-indonesia/">Ch.
+									205</a><span><i>2 hours ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/seoul-station-druid-chapter-204-bahasa-indonesia/">Ch.
+									204</a><span><i>2 days ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/seoul-station-druid-chapter-203-bahasa-indonesia/">Ch.
+									203</a><span><i>2 days ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+			<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="452301"> <a rel="452301" class="series" href="https://komikcast.li/komik/tale-of-vengenful-spirits/">
+																								<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/05/Tale_of_Vengenful_Spirits-e1747807450313.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="452301" href="https://komikcast.li/komik/tale-of-vengenful-spirits/">
+						<h3>Tale of Vengenful Spirits</h3>
+					</a>
+					<ul class="Manhwa">
+						
+							<li><a href="https://komikcast.li/chapter/tale-of-vengenful-spirits-chapter-17-bahasa-indonesia/">Ch.
+									17</a><span><i>5 hours ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/tale-of-vengenful-spirits-chapter-16-bahasa-indonesia/">Ch.
+									16</a><span><i>1 day ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/tale-of-vengenful-spirits-chapter-15-bahasa-indonesia/">Ch.
+									15</a><span><i>4 weeks ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+			<div class="utao">
+			<div class="uta">
+				<div class="imgu data-tooltip" data-tooltip-id="283827"> <a rel="283827" class="series" href="https://komikcast.li/komik/killing-killer/">
+																								<img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/05/Killing_killer-e1747934719522.jpg?w=202&h=204">
+
+					</a></div>
+				<div class="luf">
+					<a class="series data-tooltip" data-tooltip-id="283827" href="https://komikcast.li/komik/killing-killer/">
+						<h3>Killing Killer</h3>
+					</a>
+					<ul class="Manhwa">
+						
+							<li><a href="https://komikcast.li/chapter/killing-killer-chapter-116-bahasa-indonesia/">Ch.
+									116</a><span><i>5 hours ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/killing-killer-chapter-115-bahasa-indonesia/">Ch.
+									115</a><span><i>2 months ago</i></span>
+							</li>
+
+						
+							<li><a href="https://komikcast.li/chapter/killing-killer-chapter-114-bahasa-indonesia/">Ch.
+									114</a><span><i>2 months ago</i></span>
+							</li>
+
+											</ul>
+				</div>
+			</div>
+		</div>
+		<!--selesai-->
+
+
+
+
+
+
+
+</div>   </div>
+   				
+   <div class="bixbox">
+      <div class="releases">
+         <h3><span>Rilisan Terbaru</span></h3>
+         <a class="vl" href="https://komikcast.li/daftar-komik/?orderby=update">View All</a>
+      </div>
+         <div class="listupd">
+
+                         <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="412292"> <a rel="412292" class="series" href="https://komikcast.li/komik/the-childe/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2024/09/The-Childe.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="412292" href="https://komikcast.li/komik/the-childe/" title="The Childe">
+                           <h3>The Childe</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/the-childe-chapter-39-bahasa-indonesia/">Chapter
+                                       39</a><span><i>50 seconds ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-childe-chapter-38-bahasa-indonesia/">Chapter
+                                       38</a><span><i>55 seconds ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-childe-chapter-37-bahasa-indonesia/">Chapter
+                                       37</a><span><i>58 seconds ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="103997"> <a rel="103997" class="series" href="https://komikcast.li/komik/the-strongest-dull-princes-secret-battle-for-the-throne/">
+                           <span class="hot">Hot</span>                           
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2022/04/tsd3125612512331-e1650076553692.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="103997" href="https://komikcast.li/komik/the-strongest-dull-princes-secret-battle-for-the-throne/" title="The Strongest Dull Prince’s Secret Battle for the Throne">
+                           <h3>The Strongest Dull Prince’s Secret Battle for the Throne</h3>
+                       </a>
+                       <ul class="Manga">
+                           
+                               <li><a href="https://komikcast.li/chapter/the-strongest-dull-princes-secret-battle-for-the-throne-chapter-40-bahasa-indonesia/">Chapter
+                                       40</a><span><i>7 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-strongest-dull-princes-secret-battle-for-the-throne-chapter-39-bahasa-indonesia/">Chapter
+                                       39</a><span><i>2 months ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-strongest-dull-princes-secret-battle-for-the-throne-chapter-38-bahasa-indonesia/">Chapter
+                                       38</a><span><i>2 months ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="168534"> <a rel="168534" class="series" href="https://komikcast.li/komik/jungle-juice/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2021/01/JJ01822-e1609922499466.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="168534" href="https://komikcast.li/komik/jungle-juice/" title="Jungle Juice">
+                           <h3>Jungle Juice</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/jungle-juice-chapter-171-bahasa-indonesia/">Chapter
+                                       171</a><span><i>8 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/jungle-juice-chapter-170-bahasa-indonesia/">Chapter
+                                       170</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/jungle-juice-chapter-169-bahasa-indonesia/">Chapter
+                                       169</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="3793"> <a rel="3793" class="series" href="https://komikcast.li/komik/soul-land-ii/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2017/11/Soul_Land_II.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="3793" href="https://komikcast.li/komik/soul-land-ii/" title="Soul Land II">
+                           <h3>Soul Land II</h3>
+                       </a>
+                       <ul class="Manhua">
+                           
+                               <li><a href="https://komikcast.li/chapter/soul-land-ii-chapter-425-bahasa-indonesia/">Chapter
+                                       425</a><span><i>16 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/soul-land-ii-chapter-424-bahasa-indonesia/">Chapter
+                                       424</a><span><i>1 day ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/soul-land-ii-chapter-423-bahasa-indonesia/">Chapter
+                                       423</a><span><i>1 week ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="412792"> <a rel="412792" class="series" href="https://komikcast.li/komik/the-evil-god-descends-i-own-great-hell/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2024/09/punya_manhua_yahaha.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="412792" href="https://komikcast.li/komik/the-evil-god-descends-i-own-great-hell/" title="The Evil God Descends, I Own Great Hell">
+                           <h3>The Evil God Descends, I Own Great Hell</h3>
+                       </a>
+                       <ul class="Manhua">
+                           
+                               <li><a href="https://komikcast.li/chapter/the-evil-god-descends-i-own-great-hell-chapter-59-bahasa-indonesia/">Chapter
+                                       59</a><span><i>16 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-evil-god-descends-i-own-great-hell-chapter-58-bahasa-indonesia/">Chapter
+                                       58</a><span><i>1 day ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-evil-god-descends-i-own-great-hell-chapter-57-bahasa-indonesia/">Chapter
+                                       57</a><span><i>2 days ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="202593"> <a rel="202593" class="series" href="https://komikcast.li/komik/record-of-the-mightiest-lord/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2022/12/mightiest.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="202593" href="https://komikcast.li/komik/record-of-the-mightiest-lord/" title="Record of The Mightiest Lord">
+                           <h3>Record of The Mightiest Lord</h3>
+                       </a>
+                       <ul class="Manhua">
+                           
+                               <li><a href="https://komikcast.li/chapter/record-of-the-mightiest-lord-chapter-58-bahasa-indonesia/">Chapter
+                                       58</a><span><i>17 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/record-of-the-mightiest-lord-chapter-57-bahasa-indonesia/">Chapter
+                                       57</a><span><i>3 days ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/record-of-the-mightiest-lord-chapter-56-bahasa-indonesia/">Chapter
+                                       56</a><span><i>4 days ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="209841"> <a rel="209841" class="series" href="https://komikcast.li/komik/the-king-of-ten-thousand-presence/">
+                           <span class="hot">Hot</span>                           
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2021/08/ar135235226263-e1629770949207.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="209841" href="https://komikcast.li/komik/the-king-of-ten-thousand-presence/" title="The King of Ten Thousand Presence (King of All Phases)">
+                           <h3>The King of Ten Thousand Presence (King of All Phases)</h3>
+                       </a>
+                       <ul class="Manhua">
+                           
+                               <li><a href="https://komikcast.li/chapter/the-king-of-ten-thousand-presence-the-king-of-all-phase-chapter-173-bahasa-indonesia/">Chapter
+                                       173</a><span><i>18 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-king-of-ten-thousand-presence-the-king-of-all-phase-chapter-172-bahasa-indonesia/">Chapter
+                                       172</a><span><i>18 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-king-of-ten-thousand-presence-the-king-of-all-phase-chapter-171-bahasa-indonesia/">Chapter
+                                       171</a><span><i>1 day ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="209975"> <a rel="209975" class="series" href="https://komikcast.li/komik/solo-max-level-newbie/">
+                           <span class="hot">Hot</span>                           
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/11/solomax.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="209975" href="https://komikcast.li/komik/solo-max-level-newbie/" title="Solo Max-Level Newbie">
+                           <h3>Solo Max-Level Newbie</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/solo-max-level-newbie-chapter-219-bahasa-indonesia/">Chapter
+                                       219</a><span><i>20 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/solo-max-level-newbie-chapter-218-bahasa-indonesia/">Chapter
+                                       218</a><span><i>7 days ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/solo-max-level-newbie-chapter-217-bahasa-indonesia/">Chapter
+                                       217</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="308825"> <a rel="308825" class="series" href="https://komikcast.li/komik/sss-class-suicide-hunter/">
+                           <span class="hot">Hot</span>                           
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2022/12/SSSClassSuicideHunteroCover01.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="308825" href="https://komikcast.li/komik/sss-class-suicide-hunter/" title="SSS-Class Suicide Hunter">
+                           <h3>SSS-Class Suicide Hunter</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/sss-class-suicide-hunter-chapter-148-bahasa-indonesia/">Chapter
+                                       148</a><span><i>24 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/sss-class-suicide-hunter-chapter-147-bahasa-indonesia/">Chapter
+                                       147</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/sss-class-suicide-hunter-chapter-146-bahasa-indonesia/">Chapter
+                                       146</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="354773"> <a rel="354773" class="series" href="https://komikcast.li/komik/reincarnated-in-a-cursed-game/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/08/cursed_game.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="354773" href="https://komikcast.li/komik/reincarnated-in-a-cursed-game/" title="Reincarnated In a Cursed Game">
+                           <h3>Reincarnated In a Cursed Game</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/reincarnated-in-a-cursed-game-chapter-30-bahasa-indonesia/">Chapter
+                                       30</a><span><i>26 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/reincarnated-in-a-cursed-game-chapter-29-bahasa-indonesia/">Chapter
+                                       29</a><span><i>1 week ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/reincarnated-in-a-cursed-game-chapter-28-bahasa-indonesia/">Chapter
+                                       28</a><span><i>1 week ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="263637"> <a rel="263637" class="series" href="https://komikcast.li/komik/lanke-special-destiny/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2022/05/download.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="263637" href="https://komikcast.li/komik/lanke-special-destiny/" title="Lanke Special Destiny">
+                           <h3>Lanke Special Destiny</h3>
+                       </a>
+                       <ul class="Manhua">
+                           
+                               <li><a href="https://komikcast.li/chapter/lanke-special-destiny-lan-ke-qi-yuan-chapter-193-bahasa-indonesia/">Chapter
+                                       193</a><span><i>39 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/lanke-special-destiny-lan-ke-qi-yuan-chapter-192-bahasa-indonesia/">Chapter
+                                       192</a><span><i>39 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/lanke-special-destiny-lan-ke-qi-yuan-chapter-191-bahasa-indonesia/">Chapter
+                                       191</a><span><i>6 days ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="454214"> <a rel="454214" class="series" href="https://komikcast.li/komik/lord-of-summons-sudden-mutation/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/06/JnvbZR.webp?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="454214" href="https://komikcast.li/komik/lord-of-summons-sudden-mutation/" title="Lord of Summons! Sudden Mutation">
+                           <h3>Lord of Summons! Sudden Mutation</h3>
+                       </a>
+                       <ul class="Manhua">
+                           
+                               <li><a href="https://komikcast.li/chapter/lord-of-summons-sudden-mutation-chapter-30-bahasa-indonesia/">Chapter
+                                       30</a><span><i>38 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/lord-of-summons-sudden-mutation-chapter-29-bahasa-indonesia/">Chapter
+                                       29</a><span><i>11 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/lord-of-summons-sudden-mutation-chapter-28-bahasa-indonesia/">Chapter
+                                       28</a><span><i>1 week ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="230185"> <a rel="230185" class="series" href="https://komikcast.li/komik/drawing-saikyou-mangaka-wa-oekaki-skill-de-isekai-musou-suru/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/01/5c9e499d-1bde-4031-b827-237b33435cc7.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="230185" href="https://komikcast.li/komik/drawing-saikyou-mangaka-wa-oekaki-skill-de-isekai-musou-suru/" title="Drawing: Saikyou Mangaka wa Oekaki Skill de Isekai Musou Suru!">
+                           <h3>Drawing: Saikyou Mangaka wa Oekaki Skill de Isekai Musou Suru!</h3>
+                       </a>
+                       <ul class="Manga">
+                           
+                               <li><a href="https://komikcast.li/chapter/drawing-saikyou-mangaka-wa-oekaki-skill-de-isekai-musou-suru-chapter-158-bahasa-indonesia/">Chapter
+                                       158</a><span><i>43 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/drawing-saikyou-mangaka-wa-oekaki-skill-de-isekai-musou-suru-chapter-157-bahasa-indonesia/">Chapter
+                                       157</a><span><i>1 day ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/drawing-saikyou-mangaka-wa-oekaki-skill-de-isekai-musou-suru-chapter-156-bahasa-indonesia/">Chapter
+                                       156</a><span><i>3 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="370458"> <a rel="370458" class="series" href="https://komikcast.li/komik/bloodhounds-regression-instinct/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/11/br642523423-e1700792931198.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="370458" href="https://komikcast.li/komik/bloodhounds-regression-instinct/" title="Bloodhound’s Regression Instinct">
+                           <h3>Bloodhound’s Regression Instinct</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/bloodhounds-regression-instinct-chapter-76-bahasa-indonesia/">Chapter
+                                       76</a><span><i>44 minutes ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/bloodhounds-regression-instinct-chapter-75-bahasa-indonesia/">Chapter
+                                       75</a><span><i>6 days ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/bloodhounds-regression-instinct-chapter-74-bahasa-indonesia/">Chapter
+                                       74</a><span><i>6 days ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="443767"> <a rel="443767" class="series" href="https://komikcast.li/komik/the-magic-towers-problem-child/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/03/tmt532523432-scaled-e1743280252735.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="443767" href="https://komikcast.li/komik/the-magic-towers-problem-child/" title="The Magic Tower&#8217;s Problem Child">
+                           <h3>The Magic Tower&#8217;s Problem Child</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/the-magic-towers-problem-child-chapter-25-bahasa-indonesia/">Chapter
+                                       25</a><span><i>1 hour ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-magic-towers-problem-child-chapter-24-bahasa-indonesia/">Chapter
+                                       24</a><span><i>1 week ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/the-magic-towers-problem-child-chapter-23-bahasa-indonesia/">Chapter
+                                       23</a><span><i>1 week ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="443323"> <a rel="443323" class="series" href="https://komikcast.li/komik/what-a-bountiful-harvest-demon-lord/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/03/demon.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="443323" href="https://komikcast.li/komik/what-a-bountiful-harvest-demon-lord/" title="What A Bountiful Harvest, Demon Lord!">
+                           <h3>What A Bountiful Harvest, Demon Lord!</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/what-a-bountiful-harvest-demon-lord-chapter-28-bahasa-indonesia/">Chapter
+                                       28</a><span><i>1 hour ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/what-a-bountiful-harvest-demon-lord-chapter-27-bahasa-indonesia/">Chapter
+                                       27</a><span><i>7 days ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/what-a-bountiful-harvest-demon-lord-chapter-26-bahasa-indonesia/">Chapter
+                                       26</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="367731"> <a rel="367731" class="series" href="https://komikcast.li/komik/regressing-with-the-kings-power/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/11/king.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="367731" href="https://komikcast.li/komik/regressing-with-the-kings-power/" title="Regressing with the Kings Power">
+                           <h3>Regressing with the Kings Power</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/regressing-with-the-kings-power-chapter-103-bahasa-indonesia/">Chapter
+                                       103</a><span><i>1 hour ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/regressing-with-the-kings-power-chapter-102-bahasa-indonesia/">Chapter
+                                       102</a><span><i>1 hour ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/regressing-with-the-kings-power-chapter-101-bahasa-indonesia/">Chapter
+                                       101</a><span><i>1 hour ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="312150"> <a rel="312150" class="series" href="https://komikcast.li/komik/im-not-that-kind-of-talent/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/01/Cover.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="312150" href="https://komikcast.li/komik/im-not-that-kind-of-talent/" title="I&#8217;m Not That Kind of Talent">
+                           <h3>I&#8217;m Not That Kind of Talent</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/im-not-that-kind-of-talent-chapter-94-bahasa-indonesia/">Chapter
+                                       94</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/im-not-that-kind-of-talent-chapter-93-bahasa-indonesia/">Chapter
+                                       93</a><span><i>2 days ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/im-not-that-kind-of-talent-chapter-92-bahasa-indonesia/">Chapter
+                                       92</a><span><i>2 days ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="19583"> <a rel="19583" class="series" href="https://komikcast.li/komik/one-punch-man/">
+                           <span class="hot">Hot</span>                           
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/07/6bOYYKx.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="19583" href="https://komikcast.li/komik/one-punch-man/" title="One Punch Man">
+                           <h3>One Punch Man</h3>
+                       </a>
+                       <ul class="Manga">
+                           
+                               <li><a href="https://komikcast.li/chapter/one-punch-man-chapter-212-new-bahasa-indonesia/">Chapter
+                                       212 New</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/one-punch-man-chapter-211-new-bahasa-indonesia/">Chapter
+                                       211 (263)</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/one-punch-man-chapter-210-new-bahasa-indonesia/">Chapter
+                                       210 New</a><span><i>4 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="393929"> <a rel="393929" class="series" href="https://komikcast.li/komik/guest-gun/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2024/08/Guest-Gun-e1754227274938.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="393929" href="https://komikcast.li/komik/guest-gun/" title="Guest Gun">
+                           <h3>Guest Gun</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/guest-gun-chapter-27-bahasa-indonesia/">Chapter
+                                       27</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/guest-gun-chapter-26-bahasa-indonesia/">Chapter
+                                       26</a><span><i>1 week ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/guest-gun-chapter-25-bahasa-indonesia/">Chapter
+                                       25</a><span><i>1 week ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="285474"> <a rel="285474" class="series" href="https://komikcast.li/komik/youngest-son-of-the-namgung-clan/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/05/Namgung-e1748362142117.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="285474" href="https://komikcast.li/komik/youngest-son-of-the-namgung-clan/" title="Youngest Son of the NamGung Clan">
+                           <h3>Youngest Son of the NamGung Clan</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/youngest-son-of-the-namgung-clan-chapter-90-bahasa-indonesia/">Chapter
+                                       90</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/youngest-son-of-the-namgung-clan-chapter-89-bahasa-indonesia/">Chapter
+                                       89</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/youngest-son-of-the-namgung-clan-chapter-88-bahasa-indonesia/">Chapter
+                                       88</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="201077"> <a rel="201077" class="series" href="https://komikcast.li/komik/seoul-station-druid/">
+                           <span class="hot">Hot</span>                           
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/07/druid.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="201077" href="https://komikcast.li/komik/seoul-station-druid/" title="Seoul Station Druid">
+                           <h3>Seoul Station Druid</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/seoul-station-druid-chapter-205-bahasa-indonesia/">Chapter
+                                       205</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/seoul-station-druid-chapter-204-bahasa-indonesia/">Chapter
+                                       204</a><span><i>2 days ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/seoul-station-druid-chapter-203-bahasa-indonesia/">Chapter
+                                       203</a><span><i>2 days ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="466666"> <a rel="466666" class="series" href="https://komikcast.li/komik/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/08/81391721-027a-4b7a-96f7-b8b35c433488.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="466666" href="https://komikcast.li/komik/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken/" title="Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken">
+                           <h3>Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken</h3>
+                       </a>
+                       <ul class="Manga">
+                           
+                               <li><a href="https://komikcast.li/chapter/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken-chapter-01-bahasa-indonesia/">Chapter
+                                       01</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="360392"> <a rel="360392" class="series" href="https://komikcast.li/komik/brave-x-devil-queen/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/09/bdv32323-e1695477338672.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="360392" href="https://komikcast.li/komik/brave-x-devil-queen/" title="Brave X Devil Queen">
+                           <h3>Brave X Devil Queen</h3>
+                       </a>
+                       <ul class="Manhua">
+                           
+                               <li><a href="https://komikcast.li/chapter/brave-x-devil-queen-chapter-170-bahasa-indonesia/">Chapter
+                                       170</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/brave-x-devil-queen-chapter-169-bahasa-indonesia/">Chapter
+                                       169</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/brave-x-devil-queen-chapter-168-bahasa-indonesia/">Chapter
+                                       168</a><span><i>6 days ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="451849"> <a rel="451849" class="series" href="https://komikcast.li/komik/star-ginseng-store/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/05/i481878.png?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="451849" href="https://komikcast.li/komik/star-ginseng-store/" title="Star Ginseng Store">
+                           <h3>Star Ginseng Store</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/star-ginseng-store-chapter-155-bahasa-indonesia/">Chapter
+                                       155</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/star-ginseng-store-chapter-154-bahasa-indonesia/">Chapter
+                                       154</a><span><i>1 day ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/star-ginseng-store-chapter-153-bahasa-indonesia/">Chapter
+                                       153</a><span><i>1 day ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="239067"> <a rel="239067" class="series" href="https://komikcast.li/komik/my-female-apprentices-are-all-big-shots-from-the-future/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2021/12/mfaa151221.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="239067" href="https://komikcast.li/komik/my-female-apprentices-are-all-big-shots-from-the-future/" title="My Female Apprentices Are All Big Shots From the Future">
+                           <h3>My Female Apprentices Are All Big Shots From the Future</h3>
+                       </a>
+                       <ul class="Manhua">
+                           
+                               <li><a href="https://komikcast.li/chapter/my-female-apprentices-are-all-big-shots-from-the-future-chapter-355-bahasa-indonesia/">Chapter
+                                       355</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/my-female-apprentices-are-all-big-shots-from-the-future-chapter-354-bahasa-indonesia/">Chapter
+                                       354</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/my-female-apprentices-are-all-big-shots-from-the-future-chapter-353-bahasa-indonesia/">Chapter
+                                       353</a><span><i>2 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="446424"> <a rel="446424" class="series" href="https://komikcast.li/komik/maou-ga-inaka-ni-totsuidara/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/04/mgi532432432-e1744774448293.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="446424" href="https://komikcast.li/komik/maou-ga-inaka-ni-totsuidara/" title="Maou ga Inaka ni Totsuidara">
+                           <h3>Maou ga Inaka ni Totsuidara</h3>
+                       </a>
+                       <ul class="Manga">
+                           
+                               <li><a href="https://komikcast.li/chapter/maou-ga-inaka-ni-totsuidara-chapter-22-bahasa-indonesia/">Chapter
+                                       22</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/maou-ga-inaka-ni-totsuidara-chapter-21-bahasa-indonesia/">Chapter
+                                       21</a><span><i>1 day ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/maou-ga-inaka-ni-totsuidara-chapter-20-bahasa-indonesia/">Chapter
+                                       20</a><span><i>2 days ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="404576"> <a rel="404576" class="series" href="https://komikcast.li/komik/hima-ten/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2024/07/Hima-Ten.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="404576" href="https://komikcast.li/komik/hima-ten/" title="Hima-Ten!">
+                           <h3>Hima-Ten!</h3>
+                       </a>
+                       <ul class="Manga">
+                           
+                               <li><a href="https://komikcast.li/chapter/hima-ten-chapter-44-bahasa-indonesia/">Chapter
+                                       44</a><span><i>2 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/hima-ten-chapter-43-bahasa-indonesia/">Chapter
+                                       43</a><span><i>2 months ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/hima-ten-chapter-42-bahasa-indonesia/">Chapter
+                                       42</a><span><i>2 months ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="454770"> <a rel="454770" class="series" href="https://komikcast.li/komik/become-the-strongest-hero-through-the-cheat-system/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/06/heroes.jpeg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="454770" href="https://komikcast.li/komik/become-the-strongest-hero-through-the-cheat-system/" title="Become the Strongest Hero Through the Cheat System">
+                           <h3>Become the Strongest Hero Through the Cheat System</h3>
+                       </a>
+                       <ul class="Manga">
+                           
+                               <li><a href="https://komikcast.li/chapter/become-the-strongest-hero-through-the-cheat-system-chapter-71-bahasa-indonesia/">Chapter
+                                       71</a><span><i>3 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/become-the-strongest-hero-through-the-cheat-system-chapter-70-bahasa-indonesia/">Chapter
+                                       70</a><span><i>14 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/become-the-strongest-hero-through-the-cheat-system-chapter-69-bahasa-indonesia/">Chapter
+                                       69</a><span><i>1 day ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+                  <div class="utao">
+               <div class="uta">
+                   <div class="imgu data-tooltip" data-tooltip-id="452301"> <a rel="452301" class="series" href="https://komikcast.li/komik/tale-of-vengenful-spirits/">
+                                                      
+                                                      <img loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/05/Tale_of_Vengenful_Spirits-e1747807450313.jpg?w=202&h=204">
+
+                       </a></div>
+                   <div class="luf">
+                       <a class="series data-tooltip" data-tooltip-id="452301" href="https://komikcast.li/komik/tale-of-vengenful-spirits/" title="Tale of Vengenful Spirits">
+                           <h3>Tale of Vengenful Spirits</h3>
+                       </a>
+                       <ul class="Manhwa">
+                           
+                               <li><a href="https://komikcast.li/chapter/tale-of-vengenful-spirits-chapter-17-bahasa-indonesia/">Chapter
+                                       17</a><span><i>5 hours ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/tale-of-vengenful-spirits-chapter-16-bahasa-indonesia/">Chapter
+                                       16</a><span><i>1 day ago</i></span>
+                               </li>
+
+                           
+                               <li><a href="https://komikcast.li/chapter/tale-of-vengenful-spirits-chapter-15-bahasa-indonesia/">Chapter
+                                       15</a><span><i>4 weeks ago</i></span>
+                               </li>
+
+                                                  </ul>
+                   </div>
+               </div>
+           </div>
+              <!--selesai-->
+
+
+
+
+
+
+
+
+
+
+       <div class="hpage"><a href="/daftar-komik/?sortby=update">View More <span class="dashicons dashicons-arrow-right-alt2"></a></div>
+
+   </div>   </div>
+   
+
+</div>
+
+
+<div id="sidebar">
+	<div class="section"><div class="releases"><h4><span>Genre</span></h4></div>      <ul class="genre"> <li><a href="https://komikcast.li/genres/4-koma/" title="View all seri in genre 4-Koma" >4-Koma (41)</a></li><li><a href="https://komikcast.li/genres/action/" title="View all seri in genre Action" >Action (4501)</a></li><li><a href="https://komikcast.li/genres/adventure/" title="View all seri in genre Adventure" >Adventure (2443)</a></li><li><a href="https://komikcast.li/genres/comedy/" title="View all seri in genre Comedy" >Comedy (3812)</a></li><li><a href="https://komikcast.li/genres/cooking/" title="View all seri in genre Cooking" >Cooking (56)</a></li><li><a href="https://komikcast.li/genres/demons/" title="View all seri in genre Demons" >Demons (103)</a></li><li><a href="https://komikcast.li/genres/drama/" title="View all seri in genre Drama" >Drama (2635)</a></li><li><a href="https://komikcast.li/genres/ecchi/" title="View all seri in genre Ecchi" >Ecchi (1308)</a></li><li><a href="https://komikcast.li/genres/fantasy/" title="View all seri in genre Fantasy" >Fantasy (4418)</a></li><li><a href="https://komikcast.li/genres/game/" title="View all seri in genre Game" >Game (128)</a></li><li><a href="https://komikcast.li/genres/gender-bender/" title="View all seri in genre Gender Bender" >Gender Bender (201)</a></li><li><a href="https://komikcast.li/genres/gore/" title="View all seri in genre Gore" >Gore (61)</a></li><li><a href="https://komikcast.li/genres/harem/" title="View all seri in genre Harem" >Harem (840)</a></li><li><a href="https://komikcast.li/genres/historical/" title="View all seri in genre Historical" >Historical (391)</a></li><li><a href="https://komikcast.li/genres/horror/" title="View all seri in genre Horror" >Horror (361)</a></li><li><a href="https://komikcast.li/genres/isekai/" title="View all seri in genre Isekai" >Isekai (743)</a></li><li><a href="https://komikcast.li/genres/josei/" title="View all seri in genre Josei" >Josei (123)</a></li><li><a href="https://komikcast.li/genres/magic/" title="View all seri in genre Magic" >Magic (304)</a></li><li><a href="https://komikcast.li/genres/martial-arts/" title="View all seri in genre Martial Arts" >Martial Arts (1037)</a></li><li><a href="https://komikcast.li/genres/mature/" title="View all seri in genre Mature" >Mature (377)</a></li><li><a href="https://komikcast.li/genres/mecha/" title="View all seri in genre Mecha" >Mecha (56)</a></li><li><a href="https://komikcast.li/genres/medical/" title="View all seri in genre Medical" >Medical (33)</a></li><li><a href="https://komikcast.li/genres/military/" title="View all seri in genre Military" >Military (49)</a></li><li><a href="https://komikcast.li/genres/music/" title="View all seri in genre Music" >Music (36)</a></li><li><a href="https://komikcast.li/genres/mystery/" title="View all seri in genre Mystery" >Mystery (495)</a></li><li><a href="https://komikcast.li/genres/one-shot/" title="View all seri in genre One-Shot" >One-Shot (686)</a></li><li><a href="https://komikcast.li/genres/police/" title="View all seri in genre Police" >Police (22)</a></li><li><a href="https://komikcast.li/genres/psychological/" title="View all seri in genre Psychological" >Psychological (362)</a></li><li><a href="https://komikcast.li/genres/reincarnation/" title="View all seri in genre Reincarnation" >Reincarnation (192)</a></li><li><a href="https://komikcast.li/genres/romance/" title="View all seri in genre Romance" >Romance (3552)</a></li><li><a href="https://komikcast.li/genres/school/" title="View all seri in genre School" >School (339)</a></li><li><a href="https://komikcast.li/genres/school-life/" title="View all seri in genre School Life" >School Life (1598)</a></li><li><a href="https://komikcast.li/genres/sci-fi/" title="View all seri in genre Sci-Fi" >Sci-Fi (444)</a></li><li><a href="https://komikcast.li/genres/seinen/" title="View all seri in genre Seinen" >Seinen (1365)</a></li><li><a href="https://komikcast.li/genres/shoujo/" title="View all seri in genre Shoujo" >Shoujo (444)</a></li><li><a href="https://komikcast.li/genres/shoujo-ai/" title="View all seri in genre Shoujo Ai" >Shoujo Ai (245)</a></li><li><a href="https://komikcast.li/genres/shounen/" title="View all seri in genre Shounen" >Shounen (2683)</a></li><li><a href="https://komikcast.li/genres/shounen-ai/" title="View all seri in genre Shounen Ai" >Shounen Ai (14)</a></li><li><a href="https://komikcast.li/genres/slice-of-life/" title="View all seri in genre Slice of Life" >Slice of Life (1850)</a></li><li><a href="https://komikcast.li/genres/sports/" title="View all seri in genre Sports" >Sports (120)</a></li><li><a href="https://komikcast.li/genres/super-power/" title="View all seri in genre Super Power" >Super Power (49)</a></li><li><a href="https://komikcast.li/genres/supernatural/" title="View all seri in genre Supernatural" >Supernatural (1315)</a></li><li><a href="https://komikcast.li/genres/thriller/" title="View all seri in genre Thriller" >Thriller (95)</a></li><li><a href="https://komikcast.li/genres/tragedy/" title="View all seri in genre Tragedy" >Tragedy (296)</a></li><li><a href="https://komikcast.li/genres/vampire/" title="View all seri in genre Vampire" >Vampire (37)</a></li><li><a href="https://komikcast.li/genres/webtoons/" title="View all seri in genre Webtoons" >Webtoons (110)</a></li><li><a href="https://komikcast.li/genres/yuri/" title="View all seri in genre Yuri" >Yuri (174)</a></li> </ul>
+      </div>
+   <div class="section"><div class="releases"><h4><span>Join Our Discord Server!</span></h4></div>			<div class="textwidget"><div class="Join Discord"><a href="https://discord.gg/n8XEka8" target="_blank" rel="noopener"><img decoding="async" src="https://komikcast.li/wp-content/uploads/2017/10/adasa.png" /></a></div>
+</div>
+		</div><div class="section"><div class="releases"><h4><span>Chat</span></h4></div>			<div class="textwidget"><p><script id="cid0020000335779072310" data-cfasync="false" async src="//st.chatango.com/js/gz/emb.js" style="width: 100%;height: 450px;">{"handle":"komikcastsite","arch":"js","styles":{"a":"0084ef","b":100,"c":"FFFFFF","d":"FFFFFF","k":"0084ef","l":"0084ef","m":"0084ef","n":"FFFFFF","p":"10","q":"0084ef","r":100,"usricon":0.85,"cnrs":"0.35","fwtickm":1}}</script></p>
+</div>
+		</div><div class="section"><div class="releases"><h4><span>Popular Manga</span></h4></div>      <div class='widget-post'>
+         <div class="serieslist pop">
+            <ul>
+                
+                                       <li class="topone">
+                        <div class="limit">
+                           <div class="shadow"></div>
+                           <div class="bw">
+                              <div class="ctr">1</div>
+                              <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="121519" href="https://komikcast.li/komik/murim-login/" rel="121519">
+                                                                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2024/07/murim-login.jpeg?w=225&q=50">
+
+                                 </a></div>
+                              <div class="leftseries">
+                                 <h2><a class="series data-tooltip" data-tooltip-id="121519" href="https://komikcast.li/komik/murim-login/" rel="121519">Murim Login</a></h2>
+                                 <span><b>Genres</b>:<a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/game/" rel="tag">Game</a>, <a href="https://komikcast.li/genres/martial-arts/" rel="tag">Martial Arts</a></span>
+                                 <span>2020</span>
+                              </div>
+                           </div>
+                           
+                                                      <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2024/07/murim-login.jpeg?w=225&q=50">
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">2</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="74488" href="https://komikcast.li/komik/eleceed/" rel="74488">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2020/12/31013-e1609090459258.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="74488" href="https://komikcast.li/komik/eleceed/" rel="74488">Eleceed</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/fantasy/" rel="tag">Fantasy</a>, <a href="https://komikcast.li/genres/supernatural/" rel="tag">Supernatural</a></span>
+                           <span>2018</span>
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">3</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="48401" href="https://komikcast.li/komik/god-martial-arts/" rel="48401">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2019/08/mf903fkaedfad-e1565971570852.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="48401" href="https://komikcast.li/komik/god-martial-arts/" rel="48401">God of Martial Arts</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/adventure/" rel="tag">Adventure</a>, <a href="https://komikcast.li/genres/fantasy/" rel="tag">Fantasy</a>, <a href="https://komikcast.li/genres/harem/" rel="tag">Harem</a>, <a href="https://komikcast.li/genres/isekai/" rel="tag">Isekai</a>, <a href="https://komikcast.li/genres/martial-arts/" rel="tag">Martial Arts</a>, <a href="https://komikcast.li/genres/romance/" rel="tag">Romance</a>, <a href="https://komikcast.li/genres/seinen/" rel="tag">Seinen</a></span>
+                           <span>2017</span>
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">4</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="94205" href="https://komikcast.li/komik/magic-emperor/" rel="94205">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2019/10/magic-emperor.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="94205" href="https://komikcast.li/komik/magic-emperor/" rel="94205">Magic Emperor</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/adventure/" rel="tag">Adventure</a>, <a href="https://komikcast.li/genres/fantasy/" rel="tag">Fantasy</a>, <a href="https://komikcast.li/genres/harem/" rel="tag">Harem</a>, <a href="https://komikcast.li/genres/magic/" rel="tag">Magic</a>, <a href="https://komikcast.li/genres/martial-arts/" rel="tag">Martial Arts</a>, <a href="https://komikcast.li/genres/supernatural/" rel="tag">Supernatural</a></span>
+                           <span>2018</span>
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">5</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="73700" href="https://komikcast.li/komik/rebirth-of-the-urban-immortal-cultivator/" rel="73700">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2022/07/rotu762352323-e1656913062334.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="73700" href="https://komikcast.li/komik/rebirth-of-the-urban-immortal-cultivator/" rel="73700">Rebirth Of The Urban Immortal Cultivator</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/drama/" rel="tag">Drama</a>, <a href="https://komikcast.li/genres/magic/" rel="tag">Magic</a>, <a href="https://komikcast.li/genres/school-life/" rel="tag">School Life</a>, <a href="https://komikcast.li/genres/seinen/" rel="tag">Seinen</a>, <a href="https://komikcast.li/genres/supernatural/" rel="tag">Supernatural</a></span>
+                           <span>2018</span>
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">6</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="126437" href="https://komikcast.li/komik/nano-machine/" rel="126437">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2025/05/Nano-Machine-e1748461404989.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="126437" href="https://komikcast.li/komik/nano-machine/" rel="126437">Nano Machine</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/adventure/" rel="tag">Adventure</a>, <a href="https://komikcast.li/genres/fantasy/" rel="tag">Fantasy</a>, <a href="https://komikcast.li/genres/martial-arts/" rel="tag">Martial Arts</a></span>
+                           <span>2020</span>
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">7</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="17739" href="https://komikcast.li/komik/kimetsu-no-yaiba/" rel="17739">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2019/08/nezukoyaiba-e1565478995401.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="17739" href="https://komikcast.li/komik/kimetsu-no-yaiba/" rel="17739">Kimetsu no Yaiba</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/demons/" rel="tag">Demons</a>, <a href="https://komikcast.li/genres/historical/" rel="tag">Historical</a>, <a href="https://komikcast.li/genres/shounen/" rel="tag">Shounen</a>, <a href="https://komikcast.li/genres/supernatural/" rel="tag">Supernatural</a></span>
+                           <span>Feb 15, 2016</span>
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">8</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="208537" href="https://komikcast.li/komik/spirit-sword-sovereign/" rel="208537">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2019/07/321321fdsfga.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="208537" href="https://komikcast.li/komik/spirit-sword-sovereign/" rel="208537">Spirit Sword Sovereign</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/adventure/" rel="tag">Adventure</a>, <a href="https://komikcast.li/genres/fantasy/" rel="tag">Fantasy</a>, <a href="https://komikcast.li/genres/martial-arts/" rel="tag">Martial Arts</a>, <a href="https://komikcast.li/genres/romance/" rel="tag">Romance</a>, <a href="https://komikcast.li/genres/webtoons/" rel="tag">Webtoons</a></span>
+                           <span>2017</span>
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">9</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="3772" href="https://komikcast.li/komik/soul-land/" rel="3772">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/11/soulland.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="3772" href="https://komikcast.li/komik/soul-land/" rel="3772">Soul Land</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/adventure/" rel="tag">Adventure</a>, <a href="https://komikcast.li/genres/fantasy/" rel="tag">Fantasy</a>, <a href="https://komikcast.li/genres/martial-arts/" rel="tag">Martial Arts</a>, <a href="https://komikcast.li/genres/romance/" rel="tag">Romance</a>, <a href="https://komikcast.li/genres/school-life/" rel="tag">School Life</a>, <a href="https://komikcast.li/genres/shounen/" rel="tag">Shounen</a>, <a href="https://komikcast.li/genres/supernatural/" rel="tag">Supernatural</a>, <a href="https://komikcast.li/genres/webtoons/" rel="tag">Webtoons</a></span>
+                           <span>2011</span>
+                        </div>
+                     </li>
+                                  
+                                       <li>
+                        <div class="ctr">10</div>
+                        <div class="imgseries"><a class="series data-tooltip" data-tooltip-id="66540" href="https://komikcast.li/komik/the-last-human/" rel="66540">                                                            <img width="100%" height="100%" loading="lazy" class="lazy" data-src="https://komikcast.li/wp-content/uploads/2023/09/Cover.jpg?w=225&q=50">
+
+
+                           </a></div>
+                        <div class="leftseries">
+                           <h2><a class="series data-tooltip" data-tooltip-id="66540" href="https://komikcast.li/komik/the-last-human/" rel="66540">The Last Human</a></h2>
+                           <span><b>Genres</b>: <a href="https://komikcast.li/genres/action/" rel="tag">Action</a>, <a href="https://komikcast.li/genres/horror/" rel="tag">Horror</a>, <a href="https://komikcast.li/genres/school-life/" rel="tag">School Life</a></span>
+                           <span>2018</span>
+                        </div>
+                     </li>
+                                             </ul>
+         </div>
+      </div>
+      </div>
+   			
+</div>
+
+<a href="#" class="scrollToTop"><span class="dashicons dashicons-arrow-up-alt2"></span></a>
+</div>
+</div>
+</div>
+<div class="fm">
+    <ul id="menu-bottom" class="menu"><li id="menu-item-76" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-76"><a href="https://komikcast.li/" aria-current="page"><span itemprop="name">Home</span></a></li>
+</ul></div>
+<div id="footer">
+    <footer id="colophon" class="site-footer" itemscope="itemscope" itemtype="//schema.org/WPFooter" role="contentinfo">
+        <div class="footercopyright">Semua komik di website ini hanya preview dari komik aslinya, mungkin terdapat banyak kesalahan bahasa, nama tokoh, dan alur cerita. Untuk versi aslinya, silahkan beli komiknya jika tersedia di kotamu.
+        </div>
+
+    </footer>
+</div>
+<div id="Evo" style="overflow:hidden;background: #222;">
+                <div id="teaser3" style="width: 100%;height:0;text-align: center;display: scroll;position:fixed;bottom: 100px;margin: 0 auto;z-index:9999">
+            <div align="center"><span id="close-teaser" onclick="document.getElementById('teaser3').style.display = 'none';" style="cursor:pointer;"><img src="//3.bp.blogspot.com/-wgV2RBU-PhQ/Uj-t8ybhmSI/AAAAAAAAFbM/GVhtnL_hY68/s1600/close.png" /></span></div>
+            <div class="blox">
+                <div class="kln"><div class="lmt"><div class="col-md-6"
+    style="bottom: 0; left: 0; right: 0; width:100%; margin:10px 0 auto; text-align:center;"
+    id="bannerhomefooter">
+
+
+</a><a href="https://masuk22.redirect388herosafest.com/register/C3E012B8"><img style="width:575px;max-height:70px;margin-bottom:2px;"
+            src="https://komikcast.li/wp-content/uploads/2025/03/388hero-22.gif"></a><a>
+
+</a><a href="https://masuk2.redirectbandarxlsafest.com/register/6BA13DB8"><img style="width:575px;max-height:70px;margin-bottom:2px;"
+            src="https://komikcast.li/wp-content/uploads/2025/03/BANDARXL-2.gif"></a><a>
+
+
+
+</div></div></div>            </div>
+
+        </div>
+                <center>
+
+        <!-- Histats.com  (div with counter) -->
+        <div id="histats_counter"></div>
+        <!-- Histats.com  START  (aync)-->
+        <script type="text/javascript">
+            var _Hasync = _Hasync || [];
+            _Hasync.push(['Histats.start', '1,3653987,4,128,112,33,00000001']);
+            _Hasync.push(['Histats.fasi', '1']);
+            _Hasync.push(['Histats.track_hits', '']);
+            (function() {
+                var hs = document.createElement('script');
+                hs.type = 'text/javascript';
+                hs.async = true;
+                hs.src = ('//s10.histats.com/js15_as.js');
+                (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+            })();
+        </script>
+        <noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?3653987&101" alt="" border="0"></a></noscript>
+        <!-- Histats.com  END  -->
+</div>
+
+
+<style>
+    @media (max-width: 576px) {
+        #teaser3 {
+            bottom: 13.25rem !important;
+        }
+    }
+        @media (max-width: 576px) {
+        #teaser4 {
+            bottom: 11.15rem !important;
+        }
+    }
+
+</style>
+<script type="text/javascript">
+    if (localStorage.getItem('theme-mode') == 'darkmode') {
+        document.querySelectorAll('.switch > input').forEach(function(el) {
+            el.checked = true;
+        });
+    } else {
+        document.querySelectorAll('.switch > input').forEach(function(el) {
+            el.checked = false;
+        });
+    }
+</script>
+<script type="text/javascript">
+    jQuery(function($) {
+        $('#quickswitcher input').on('click', function(e) {
+            if ($(this).is(':checked')) {
+                $('body').addClass('darkmode');
+                $('.switch input').each(function(item, key) {
+                    $(this).prop('checked', true);
+                });
+                localStorage.setItem('theme-mode', 'darkmode');
+            } else {
+                $('body').removeClass('darkmode');
+                $('.switch input').each(function(item, key) {
+                    $(this).prop('checked', false);
+                });
+                localStorage.setItem('theme-mode', 'lightmode');
+            }
+        });
+    });
+
+
+    document.addEventListener('DOMContentLoaded', () => {
+        var themeMode = localStorage.getItem('theme-mode');
+        if (!themeMode) {
+            $('body').addClass('darkmode');
+            $('.switch input').each(function(item, key) {
+                $(this).prop('checked', true);
+            });
+            localStorage.setItem('theme-mode', 'darkmode');
+        }
+    })
+
+    $('.score').each(function(index, el) {
+        var $El = $(el);
+        $El.barrating({
+            theme: 'fontawesome-stars',
+            readonly: true,
+            initialRating: $El.attr('data-current-rating')
+        });
+    });
+</script>
+
+
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/KomikCast_v2\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+		<!-- GA Google Analytics @ https://m0n.co/ga -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=UA-111351430-1"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'UA-111351430-1');
+		</script>
+
+	<script type="text/javascript" id="komik-redesign-js-before">
+/* <![CDATA[ */
+var is_user_logged_in= 0;var redirect_url='https://komikcast.li/login/?from=';var wp_rest_nonce ='821a5e3630';var tukutema_rest = 'https://komikcast.li/wp-json/tukutema/v1/';
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://komikcast.li/wp-content/themes/KomikCast_v2/js/komik.redesign.js" id="komik-redesign-js"></script>
+<script type="module" id="tukutema-pj-deps" src="https://komikcast.li/wp-content/themes/KomikCast_v2/build/76fbc858.js" defer></script><script type="module" id="tukutema-pj-delete-bookmark" src="https://komikcast.li/wp-content/themes/KomikCast_v2/build/24f41c4f.js" defer></script><script type="module" id="tukutema-pj-custom-js" src="https://komikcast.li/wp-content/themes/KomikCast_v2/build/9fbf2bdc.js" defer></script><script type="text/javascript" src="https://komikcast.li/wp-content/themes/KomikCast_v2/js/c2.js" id="comment-script-js"></script>
+<script type="text/javascript" src="https://komikcast.li/wp-content/themes/KomikCast_v2/js/htmx.min.js" id="komikcast-redesign-htmx-js"></script>
+<script type="module">
+  import LazyLoad from "https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.0.3/+esm";
+</script>
+<script>
+	var lazyLoadInstance = new LazyLoad({
+      useNative: true
+    });
+    if (typeof Swiper !== 'undefined') {
+        new Swiper(".swiper", {
+            direction: "horizontal",
+            loop: !1,
+            slidesPerView: 7,
+            spaceBetween: 10,
+            breakpoints: {
+                320: {
+                    slidesPerView: 2,
+                    spaceBetween: 20
+                },
+                480: {
+                    slidesPerView: 3,
+                    spaceBetween: 30
+                },
+                768: {
+                    slidesPerView: 4,
+                    spaceBetween: 40
+                },
+                1024: {
+                    slidesPerView: 6,
+                    spaceBetween: 16
+                },
+                1200: {
+                    slidesPerView: 7,
+                    spaceBetween: 16
+                }
+            }
+        })
+    }
+</script>
+
+<script>
+    (function($) {
+        let discusInterval = setInterval(() => {
+            $.each($('#disqus_thread iframe'), (arr, x) => {
+                let src = $(x).attr('src');
+                if (!src) {
+                    $(x).remove();
+                    clearInterval(discusInterval);
+                }
+            });
+        }, 2000);
+    })(jQuery);
+</script>
+</body>
+
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/
+
+Page Caching using Disk: Enhanced 
+
+Served from: komikcast.me @ 2025-08-14 22:42:09 by W3 Total Cache
+-->

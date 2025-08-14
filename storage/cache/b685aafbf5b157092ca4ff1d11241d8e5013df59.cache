@@ -1,0 +1,2723 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width" />
+		<meta name="theme-color" content="#6e6dfb">
+	<meta name="msapplication-navbutton-color" content="#6e6dfb">
+	<meta name="mobile-web-app-capable" content="yes">
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v25.7 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>ManhwaIndo - Baca Komik Manhwa Bahasa Indonesia</title>
+	<meta name="description" content="ManhwaIndo merupakan situs baca komik online dengan koleksi terupdate. Kalian bisa membaca ratusan judul komik (manhwa) yang kami update setiap hari secara gratis, dibalut dengan tampilan modern yang nyaman dan responsif , website ini adalah tempat terbaik untuk kalian yang ingin Baca Manhwa (komik Korea)." />
+	<link rel="canonical" href="https://manhwaindo.com/" />
+	<meta property="og:locale" content="id_ID" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="ManhwaIndo" />
+	<meta property="og:description" content="ManhwaIndo merupakan situs baca komik online dengan koleksi terupdate. Kalian bisa membaca ratusan judul komik (manhwa) yang kami update setiap hari secara gratis, dibalut dengan tampilan modern yang nyaman dan responsif , website ini adalah tempat terbaik untuk kalian yang ingin Baca Manhwa (komik Korea)." />
+	<meta property="og:url" content="https://manhwaindo.com/" />
+	<meta property="og:site_name" content="ManhwaIndo" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://manhwaindo.com/","url":"https://manhwaindo.com/","name":"ManhwaIndo - Baca Komik Manhwa Bahasa Indonesia","isPartOf":{"@id":"https://manhwaindo.com/#website"},"description":"ManhwaIndo merupakan situs baca komik online dengan koleksi terupdate. Kalian bisa membaca ratusan judul komik (manhwa) yang kami update setiap hari secara gratis, dibalut dengan tampilan modern yang nyaman dan responsif , website ini adalah tempat terbaik untuk kalian yang ingin Baca Manhwa (komik Korea).","breadcrumb":{"@id":"https://manhwaindo.com/#breadcrumb"},"inLanguage":"id"},{"@type":"BreadcrumbList","@id":"https://manhwaindo.com/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://manhwaindo.com/#website","url":"https://manhwaindo.com/","name":"ManhwaIndo","description":"Baca Komik Manhwa Bahasa Indonesia","alternateName":"ManhwaID","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://manhwaindo.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"id"}]}</script>
+	<meta name="msvalidate.01" content="00E0E8A2BC0FF7648E2C90AAF615E5F4" />
+	<meta name="google-site-verification" content="hkMT3bfre1ue47TkN_pSjaJxWa3j_DPvp-vDtCeiuJI" />
+	<meta name="p:domain_verify" content="cde2d58cdd79bdea6373263000e0535c" />
+	<meta name="yandex-verification" content="535df1c10d0bf1d4" />
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<link rel='stylesheet' id='parent-style-css' href='https://manhwaindo.com/wp-content/themes/mangareader/style.css?ver=2.2.1' type='text/css' media='all' />
+<link rel='stylesheet' id='child-style-css' href='https://manhwaindo.com/wp-content/themes/mangareader-child/style.css?ver=1.0.4' type='text/css' media='all' />
+<link rel='stylesheet' id='style-css' href='https://manhwaindo.com/wp-content/themes/mangareader-child/style.css?ver=2.2.1' type='text/css' media='all' />
+<link rel='stylesheet' id='ts-lightstyle-css' href='https://manhwaindo.com/wp-content/themes/mangareader/assets/css/lightmode.css?ver=2.2.1' type='text/css' media='all' />
+<link rel='stylesheet' id='ts-swiper-css' href='https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/css/swiper.min.css?ver=4.5.1' type='text/css' media='all' />
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/jquery.min.js?ver=3.5.1" id="jquery-js"></script>
+<script type="text/javascript" id="jquery-js-after">
+/* <![CDATA[ */
+const ts_configs={params:{"lang":{"bookmarked_label":"Bookmarked","bookmark_label":"Bookmark","bookmark_max_reached":"You have reached the maximum bookmark limit","bookmark_updates_widget_chapter_label":"Ch. ","bookmark_updates_widget_new_chapter_title":"{{number}} new chapter(s) since your last visit","bookmark_updates_widget_no_item":"Start bookmarking and reading to see your bookmark updates","history_widget_chapter_label":"Chapter"},"general":{"site_url":"https://manhwaindo.com","defaultTheme":"darkmode","ajaxUrl":"https://manhwaindo.com/wp-admin/admin-ajax.php","homeUrl":"https://manhwaindo.com/","isHome":true,"isSeriesPage":false,"isChapterPage":false,"lastUpdate":"2025-08-14 17:16:35"},"bookmark":{"max":100,"enabled":true,"isSeriesPage":false,"widget":{"bookmark_updates":{"enabled":true,"nonce":"757ee77dc209f214","tpl":{"container":"<ul class=\"tbu-container\">\n    {{items_html}}\n</ul>","item":"<li class=\"tbu-bookmark-item\" data-percentage=\"{{percentage}}\" data-id=\"{{last_episode.chapter_id}}\"\n    data-series-id=\"{{item.series_id}}\" \n    data-wp-last-chapter=\"{{item.wp_last_chapter.chapter.chapter}}\"\n    data-last-chapter=\"{{item.last_chapter}}\"\n    data-last-read=\"{{last_visited_chapter.chapter_label}}\"\n    data-new-chapters=\"{{new_chapter}}\">\n    <a href=\"#!{{item.series_id}}\" onclick=\"return TsBookmarkUpdates.redirect(this, '{{item.series_id}}')\" title=\"{{item.title}}\" class=\"tbu-bookmark-link\">\n        <div class=\"tbu-series-title\">{{item.title}}</div>\n        <div class=\"tbu-series-meta\">\n            <span class=\"tbu-numbers\">{{chapter_lang}}{{last_visited_chapter.chapter_label}}/{{item.wp_last_chapter.chapter.chapter}}{{new_chapter_html}}</span>\n            \n        </div>\n        \n    </a>\n    {{progress_html}}\n</div>","progress_bar":"<div class=\"tbu-progress-bar\" data-percentage=\"{{percentage}}\" data-id=\"{{item.series_id}}\" {{style}}></div>","new_chapter":"<sup class=\"tbu-new-chapter\" title=\"{{title_attr}}\">{{number}}</sup>"}}}},"series_history":{"widget":{"tpl":"<li>\n    <a href=\"#/\" data-id=\"{{chapter_id}}\" class=\"ts-history-item\">{{series_name}} {{chapter_label}} <b>{{chapter_number}}</b> <span class=\"post-date\">{{time}}</span></a>\n</li>"}}},exists(p){if(!p||typeof p!=="string")return!1;const k=p.split(".");let o=this.params;for(let i of k){if(o==null||!Object.prototype.hasOwnProperty.call(o,i))return!1;o=o[i];}return!0;},get(p,f=void 0){if(!p||typeof p!=="string")return typeof f==="function"?f(p):f;try{const v=p.split(".").reduce((o,k)=>o[k],this.params);return v!==void 0?v:typeof f==="function"?f(p):f;}catch{return typeof f==="function"?f(p):f;}},set(p,v){if(!p||typeof p!=="string")return;const k=p.split(".");let o=this.params;while(k.length>1){const i=k.shift();if(!o[i]||typeof o[i]!=="object")o[i]={};o=o[i];}o[k[0]]=v;},delete(p){if(!this.exists(p))return!1;const k=p.split(".");let o=this.params;for(let i=0;i<k.length-1;i++)o=o[k[i]];return delete o[k[k.length-1]];}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/function.js?ver=2.2.1" id="tsfn_scripts-js"></script>
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/tabs.js?ver=2.2.1" id="ts-tabs-js"></script>
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/bookmark.js?ver=2.2.1" id="bookmarks_script-js"></script>
+<link rel="https://api.w.org/" href="https://manhwaindo.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://manhwaindo.com/xmlrpc.php?rsd" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style id="" media="all">/* cyrillic-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9C4kDNxMZdWfMOD5VvkrjEYTLHdQ.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9C4kDNxMZdWfMOD5VvkrjNYTLHdQ.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9C4kDNxMZdWfMOD5VvkrjFYTLHdQ.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9C4kDNxMZdWfMOD5VvkrjKYTLHdQ.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9C4kDNxMZdWfMOD5VvkrjGYTLHdQ.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9C4kDNxMZdWfMOD5VvkrjHYTLHdQ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9C4kDNxMZdWfMOD5VvkrjJYTI.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrA6Qif1VFn2lg.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrA6Qif8VFn2lg.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrA6Qif0VFn2lg.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrA6Qif7VFn2lg.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrA6Qif3VFn2lg.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrA6Qif2VFn2lg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrA6Qif4VFk.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrAWRSf1VFn2lg.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrAWRSf8VFn2lg.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrAWRSf0VFn2lg.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrAWRSf7VFn2lg.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrAWRSf3VFn2lg.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrAWRSf2VFn2lg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrAWRSf4VFk.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrByRCf1VFn2lg.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrByRCf8VFn2lg.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrByRCf0VFn2lg.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrByRCf7VFn2lg.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrByRCf3VFn2lg.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrByRCf2VFn2lg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9f4kDNxMZdWfMOD5VvkrByRCf4VFk.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9E4kDNxMZdWfMOD5VvmojLeTY.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9E4kDNxMZdWfMOD5Vvk4jLeTY.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9E4kDNxMZdWfMOD5Vvm4jLeTY.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9E4kDNxMZdWfMOD5VvlIjLeTY.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9E4kDNxMZdWfMOD5VvmIjLeTY.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9E4kDNxMZdWfMOD5VvmYjLeTY.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9E4kDNxMZdWfMOD5Vvl4jL.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnZKveSxf6TF0.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnZKveQhf6TF0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnZKveShf6TF0.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnZKveRRf6TF0.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnZKveSRf6TF0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnZKveSBf6TF0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnZKveRhf6.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnSKzeSxf6TF0.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnSKzeQhf6TF0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnSKzeShf6TF0.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnSKzeRRf6TF0.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnSKzeSRf6TF0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnSKzeSBf6TF0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnSKzeRhf6.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnLK3eSxf6TF0.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnLK3eQhf6TF0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnLK3eShf6TF0.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnLK3eRRf6TF0.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnLK3eSRf6TF0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnLK3eSBf6TF0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fira Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/firasans/v17/va9B4kDNxMZdWfMOD5VnLK3eRhf6.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiGyp8kv8JHgFVrJJLucXtAKPY.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiGyp8kv8JHgFVrJJLufntAKPY.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiGyp8kv8JHgFVrJJLucHtA.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmg1hVFteOcEg.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmg1hVGdeOcEg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmg1hVF9eO.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmr19VFteOcEg.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmr19VGdeOcEg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmr19VF9eO.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmy15VFteOcEg.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmy15VGdeOcEg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiDyp8kv8JHgFVrJJLmy15VF9eO.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiEyp8kv8JHgFVrJJbecmNE.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiEyp8kv8JHgFVrJJnecmNE.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiEyp8kv8JHgFVrJJfecg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLCz7Z11lFc-K.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLCz7Z1JlFc-K.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-199577239-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-199577239-1');
+</script>
+<meta name="ahrefs-site-verification" content="53d592a11227fb6f643e2f1bb33309704c3f6aefc457a69bf2c22d591d3ea32d"/>
+<meta name="google-adsense-account" content="ca-pub-8712919449557652"/>
+
+<script>
+	
+(function($){
+    setInterval(() => {
+        $.each($('iframe'), (arr,x) => {
+            let src = $(x).attr('src');
+            if (src && src.match(/(ads-iframe)|(disqusads)/gi)) {
+                $(x).remove();
+            }
+        });
+    }, 300);
+})(jQuery);
+
+	
+</script><script>
+	$(document).ready(function(){
+		$(".shme").click(function(){
+			$(".mm").toggleClass("shwx");
+		});
+		$(".srcmob").click(function(){
+			$(".minmb").toggleClass("minmbx");
+		});
+	});
+</script>
+<script type="text/javascript">
+$(document).ready(function(){
+	
+	//Check to see if the window is top if not then display button
+	$(window).scroll(function(){
+		if ($(this).scrollTop() > 100) {
+			$('.scrollToTop').fadeIn();
+		} else {
+			$('.scrollToTop').fadeOut();
+		}
+	});
+	
+	//Click event to scroll to top
+	$('.scrollToTop').click(function(){
+		$('html, body').animate({scrollTop : 0},800);
+		return false;
+	});
+	
+});
+</script>
+<style>
+	.th, .serieslist.pop ul li.topone .limit .bw .ctr,.releases .vl,.scrollToTop,#sidebar #bm-history li a:hover,.hpage a,#footer .footermenu,.footer-az .az-list li a,.main-info .info-desc .spe span:before,.bxcl ul li span.dt a,.bookmark,.commentx #submit,.radiox input:checked ~ .checkmarkx,.advancedsearch button.searchz,.lightmode .nav_apb a:hover,.lista a,.lightmode .lista a:hover,.nextprev a,.disqusmen #commentform #submit, .blogbox .btitle .vl, .bigblogt span a,.big-slider .paging .centerpaging .swiper-pagination span.swiper-pagination-bullet-active {background:#6e6dfb} .pagination span.page-numbers.current,.quickfilter .filters .filter.submit button,#sidebar .section .ts-wpop-series-gen .ts-wpop-nav-tabs li.active span,#gallery.owl-loaded .owl-dots .owl-dot.active span,.bs.stylefiv .bsx .chfiv li a:hover,.bs.stylesix .bsx .chfiv li a:hover {background:#6e6dfb !important} 
+	#sidebar .section #searchform #searchsubmit,.series-gen .nav-tabs li.active a,.lastend .inepcx a,.nav_apb a:hover,#top-menu li a:hover,.readingnav.rnavbot .readingnavbot .readingbar .readingprogress,.lightmode .main-info .info-desc .wd-full .mgen a:hover,.lightmode .bxcl ul li .chbox:hover,.lightmode ul.taxindex li a:hover,.comment-list .comment-body .reply a:hover,.topmobile,.bxcl ul::-webkit-scrollbar-thumb,.lightmode .slider:before,.quickfilter .filters .filter .genrez::-webkit-scrollbar-thumb,.hothome .releases,.lightmode .seriestucon .seriestucont .seriestucontr .seriestugenre a:hover,.bloglist .blogbox .innerblog .thumb .btags,.slidernom2 .mainslider .limit .sliderinfo .sliderinfolimit .start-reading span:hover,.lightmode .bixbox .bvlcen .bvl,.tsfront .headfront .fsearch #submit,.tsfront .headfront .fhomebutton a,.section .wp-block-search .wp-block-search__button,.lightmode #ts-episode-history .eph-num a:hover,.paginationjs ul li.active a {background:#6e6dfb} 
+	.lightmode #sidebar .section h4, .lightmode .serieslist ul li .ctr,.listupd .utao .uta .luf ul li,.lightmode .bs .bsx:hover .tt,.soralist ul,a:hover,.lightmode .blogbox .btitle h3,.lightmode .blogbox .btitle h1,.bxcl ul li .lchx a:visited, .listupd .utao .uta .luf ul li a:visited,.lightmode .pagination a:hover,.lightmode a:hover,#sidebar .serieslist ul li .leftseries h2 a:hover,.bs.styletere .epxs,.bxcl ul li .dt a,.lightmode .main-info .info-desc .wd-full .mgen a,.lightmode #sidebar .serieslist ul li .leftseries h2 a:hover,.comment-list .comment-body .reply a,.bxcl ul li .eph-num a:visited,.headpost .allc a,.lightmode .seriestucon .seriestucont .seriestucontr .seriestugenre a,.bs.stylesix .bsx .chfiv li a,.bs.stylefor .bsx a:visited .bigor .adds .epxs,.bs.stylefiv .bsx .chfiv li a:visited .fivchap,.stylesven .sveninner .svenbottom .svenmetabot .svenchapters li a:visited,.listupd .utao.stylegg .uta .luf ul li a:visited .eggchap,.lightmode .listupd .utao.stylegg .uta .luf ul li a:visited .eggchap,.lightmode .serieslist ul li .leftseries span a {color:#6e6dfb} 
+	.bxcl ul li .lchx a:visited, .listupd .utao .uta .luf ul li a:visited,.bs.stylesix .bsx .chfiv li a {color:#6e6dfb !important} 
+	.lightmode .serieslist ul li .ctr,.advancedsearch button.searchz,.lista a,.lightmode .lista a:hover,.blogbox .boxlist .bma .bmb .bmba, .page.blog .thumb,#sidebar .section #searchform #searchsubmit,.lightmode .main-info .info-desc .wd-full .mgen a,.lightmode .bxcl ul li .chbox:hover, .comment-list .comment-body .reply a,.lightmode .seriestucon .seriestucont .seriestucontr .seriestugenre a,.slidernom2 .mainslider .limit .sliderinfo .sliderinfolimit .start-reading span:hover,.section .wp-block-search .wp-block-search__button,.lightmode #ts-episode-history .eph-num a:hover {border-color:#6e6dfb}
+	.bs.stylesix .bsx .chfiv li a:before {content: "";background: #6e6dfb;opacity: 0.2;position: absolute;display: block;left: 0;right: 0;top: 0;bottom: 0;border-radius: 10px;}
+	.bs.stylesix .bsx .chfiv li a{background:none !important;}
+	.slider.round:before{background: #333;}
+	.hpage a:hover,.bs.stylefiv .bsx .chfiv li a:hover,.bs.stylesix .bsx .chfiv li a:hover{color:#FFF !important;}
+	@media only screen and (max-width:800px) {
+		.lightmode.black .th, .lightmode .th, .th, .surprise{background:#6e6dfb} 
+		#main-menu {background: rgba(28,28,28,0.95);}
+	}
+</style>
+        <script type="text/javascript">
+                var sf_templates = "<a href=\"{search_url_escaped}\">View All Results<\/a>";
+                var sf_position = '0';
+                var sf_input = '.search-live';
+                jQuery(document).ready(function(){
+                    jQuery(sf_input).ajaxyLiveSearch({"expand":false,"searchUrl":"https:\/\/manhwaindo.com\/?s=%s","text":"Search","delay":500,"iwidth":180,"width":350,"ajaxUrl":"https:\/\/manhwaindo.com\/wp-admin\/admin-ajax.php","rtl":0});
+                    jQuery(".live-search_ajaxy-selective-input").keyup(function() {
+                        var width = jQuery(this).val().length * 8;
+                        if(width < 50) {
+                            width = 50;
+                        }
+                        jQuery(this).width(width);
+                    });
+                    jQuery(".live-search_ajaxy-selective-search").click(function() {
+                        jQuery(this).find(".live-search_ajaxy-selective-input").focus();
+                    });
+                    jQuery(".live-search_ajaxy-selective-close").click(function() {
+                        jQuery(this).parent().remove();
+                    });
+                });
+        </script>
+        <link rel="icon" href="https://manhwaindo.com/wp-content/uploads/2024/02/cropped-android-chrome-512x512-1-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://manhwaindo.com/wp-content/uploads/2024/02/cropped-android-chrome-512x512-1-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://manhwaindo.com/wp-content/uploads/2024/02/cropped-android-chrome-512x512-1-180x180.png" />
+<meta name="msapplication-TileImage" content="https://manhwaindo.com/wp-content/uploads/2024/02/cropped-android-chrome-512x512-1-270x270.png" />
+</head>
+<body data-rsssl=1 class="darkmode" itemscope="itemscope" itemtype="http://schema.org/WebPage">	<script>ts_darkmode.init();</script>
+
+<div class="mainholder">
+<div class="th headerni">
+	<div class="centernav bound">
+		
+	<div class="shme"><i class="fa fa-bars" aria-hidden="true"></i></div>
+		
+	<header role="banner" itemscope itemtype="http://schema.org/WPHeader">
+	<div class="site-branding logox">
+				<span class="logos">
+				<a title="ManhwaIndo - Baca Komik Manhwa Bahasa Indonesia" itemprop="url" href="https://manhwaindo.com/"><img src="https://manhwaindo.com/wp-content/uploads/2023/09/logo_manhwaindo-min.png" width="195" height="50" alt="ManhwaIndo - Baca Komik Manhwa Bahasa Indonesia"><span class="hdl">ManhwaIndo</span></a>
+			</span>
+						<meta itemprop="name" content="ManhwaIndo" />
+		</div>
+	</header>
+		
+	<nav id="main-menu" class="mm">
+		<span itemscope="itemscope" itemtype="http://schema.org/SiteNavigationElement" role="navigation">
+		<ul id="menu-main-menu" class="menu"><li id="menu-item-422512" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-422512"><a href="https://manhwaindo.com/explore/" itemprop="url"><span itemprop="name">Explore</span></a></li>
+<li id="menu-item-58" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-58"><a href="https://manhwaindo.com/bookmark/" itemprop="url"><span itemprop="name">Bookmark</span></a></li>
+<li id="menu-item-422513" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-422513"><a href="https://manhwaindo.com/history/" itemprop="url"><span itemprop="name">History</span></a></li>
+<li id="menu-item-139232" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-139232"><a href="https://manhwaland.cv/" itemprop="url"><span itemprop="name">Manhwaland</span></a></li>
+<li id="menu-item-223125" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-223125"><a href="https://play.google.com/store/apps/details?id=com.manhwaindo.manhwa_indo" itemprop="url"><span itemprop="name">APK</span></a></li>
+<li id="menu-item-223140" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-223140"><a href="https://manhwaindo.com/kontak/" itemprop="url"><span itemprop="name">Kontak</span></a></li>
+</ul>		</span>
+		<div class="clear"></div>
+	</nav>
+		<div class="searchx minmb">
+ 		<form action="https://manhwaindo.com/" id="form" method="get" itemprop="potentialAction" itemscope itemtype="http://schema.org/SearchAction">
+			<meta itemprop="target" content="https://manhwaindo.com/?s={query}"/>
+  			<input id="s" itemprop="query-input" class="search-live" type="text" placeholder="Search" name="s"/>
+			<button type="submit" id="submit" aria-label="search"><i class="fas fa-search" aria-hidden="true"></i></button>
+			<div class="srcmob srccls"><i class="fas fa-times-circle"></i></div>
+ 		</form>
+	</div>
+	
+	<div class="srcmob"><i class="fas fa-search" aria-hidden="true"></i></div>
+			<div id="thememode">
+			<span class="xt">Dark?</span>
+			<span id="switchtext">Switch Mode</span>
+			<label class="switch">
+			  <input type="checkbox" aria-labelledby="switchtext">
+			  <span class="slider round"></span>
+			</label>
+	</div>
+		
+	<script>
+			if (localStorage.getItem("thememode") == null){
+				if (ts_configs.get('general.defaultTheme') == "lightmode"){
+					jQuery("#thememode input[type='checkbox']").prop('checked', false);
+				}else{
+					jQuery("#thememode input[type='checkbox']").prop('checked', true);
+				}
+			}else if (localStorage.getItem("thememode") == "lightmode"){
+				jQuery("#thememode input[type='checkbox']").prop('checked', false);
+			}else{
+				jQuery("#thememode input[type='checkbox']").prop('checked', true);
+			}
+	</script>
+		
+	</div>
+	<div class="clear"></div>
+	</div>
+            <div class="slider-wrapper wrapernum3">
+                <div class="big-slider swiper-container slidernom3">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+    <div class="mainslider">
+        <div class="limit">
+            <div class="sliderinfo">
+                <div class="sliderinfolimit">
+                                            <div class="slidlc">
+                            Chapter: 383                        </div>
+                                        <a href="https://manhwaindo.com/series/black-clover/">
+                        <span class="name">Black Clover</span>
+                        <div class="desc"><p>Asta dan Yuno ditinggalkan bersama di gereja yang sama, dan tidak terpisahkan sejak saat itu. Sebagai anak-anak, mereka berjanji bahwa mereka akan bersaing satu sama lain untuk melihat siapa yang&#8230;</p>
+</div>
+                    </a>
+                    <div class="meta">
+                        <div class="metas-slider-genres"><span class="metas-genres-values"><a href="https://manhwaindo.com/genres/action/" rel="tag">Action</a> <a href="https://manhwaindo.com/genres/adventure/" rel="tag">Adventure</a> <a href="https://manhwaindo.com/genres/fantasy/" rel="tag">Fantasy</a> <a href="https://manhwaindo.com/genres/shounen/" rel="tag">Shounen</a> <a href="https://manhwaindo.com/genres/supernatural/" rel="tag">Supernatural</a></span></div>                    </div>
+                    <div class="start-reading">
+                        <a href="https://manhwaindo.com/series/black-clover/">
+                            <span>
+                                Start Reading                                <i class="fas fa-long-arrow-alt-right"></i>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="slidtrithumb">
+                <img post-id="15799" fifu-featured="1" src="https://i1.wp.com/kambingjantan.cc/storage/drive/GO2JpikbYiJx1LVGxe9DHbabJ53Cnn/TMvYgXr18K0sd11ebWFXMOikim9zsS.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Black Clover" alt="Black Clover" title="Black Clover"/>            </div>
+                            <div class="bigbanner img-blur" style="background-image: url('https://i1.wp.com/kambingjantan.cc/storage/drive/GO2JpikbYiJx1LVGxe9DHbabJ53Cnn/TMvYgXr18K0sd11ebWFXMOikim9zsS.jpg');" post-id="15799"></div>
+                    </div>
+    </div>
+</div><div class="swiper-slide">
+    <div class="mainslider">
+        <div class="limit">
+            <div class="sliderinfo">
+                <div class="sliderinfolimit">
+                                            <div class="slidlc">
+                            Chapter: 82                        </div>
+                                        <a href="https://manhwaindo.com/series/the-way-that-knight-lives-as-a-lady/">
+                        <span class="name">The Way That Knight Lives As a Lady</span>
+                        <div class="desc"><p>Pedang teman terdekat dan ajudan tepercaya menusuk tubuhku …Ketika saya membuka mata saya lagi, saya telah menjadi seorang wanita bangsawan dari kerajaan musuh. Dalam tubuh orang asing yang tidak dikenal&#8230;</p>
+</div>
+                    </a>
+                    <div class="meta">
+                        <div class="metas-slider-genres"><span class="metas-genres-values"><a href="https://manhwaindo.com/genres/fantasy/" rel="tag">Fantasy</a> <a href="https://manhwaindo.com/genres/historical/" rel="tag">Historical</a> <a href="https://manhwaindo.com/genres/manhwa/" rel="tag">Manhwa</a> <a href="https://manhwaindo.com/genres/romance/" rel="tag">Romance</a> <a href="https://manhwaindo.com/genres/shoujo/" rel="tag">Shoujo</a></span></div>                    </div>
+                    <div class="start-reading">
+                        <a href="https://manhwaindo.com/series/the-way-that-knight-lives-as-a-lady/">
+                            <span>
+                                Start Reading                                <i class="fas fa-long-arrow-alt-right"></i>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="slidtrithumb">
+                <img post-id="25612" fifu-featured="1" src="https://img-id.gmbr.pro/id/cover/The-Way-That-Knight-Lives-As-a-Lady.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Way That Knight Lives As a Lady" alt="The Way That Knight Lives As a Lady" title="The Way That Knight Lives As a Lady"/>            </div>
+                            <div class="bigbanner img-blur" style="background-image: url('https://img-id.gmbr.pro/id/cover/The-Way-That-Knight-Lives-As-a-Lady.jpg');" post-id="25612"></div>
+                    </div>
+    </div>
+</div><div class="swiper-slide">
+    <div class="mainslider">
+        <div class="limit">
+            <div class="sliderinfo">
+                <div class="sliderinfolimit">
+                                            <div class="slidlc">
+                            Chapter: 1157                        </div>
+                                        <a href="https://manhwaindo.com/series/one-piece/">
+                        <span class="name">One Piece</span>
+                        <div class="desc"><p>bercerita tentang sekelompok bajak laut yang dipimpin oleh Monkey D. Luffy yang pergi mencari harta karun legendaris bernama One Piece. Luffy menjadi manusia karet yang memiliki kekuatan memanjangkan tubuhnya setelah&#8230;</p>
+</div>
+                    </a>
+                    <div class="meta">
+                        <div class="metas-slider-genres"><span class="metas-genres-values"><a href="https://manhwaindo.com/genres/action/" rel="tag">Action</a> <a href="https://manhwaindo.com/genres/adventure/" rel="tag">Adventure</a> <a href="https://manhwaindo.com/genres/fantasy/" rel="tag">Fantasy</a> <a href="https://manhwaindo.com/genres/shounen/" rel="tag">Shounen</a> <a href="https://manhwaindo.com/genres/supernatural/" rel="tag">Supernatural</a></span></div>                    </div>
+                    <div class="start-reading">
+                        <a href="https://manhwaindo.com/series/one-piece/">
+                            <span>
+                                Start Reading                                <i class="fas fa-long-arrow-alt-right"></i>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="slidtrithumb">
+                <img src="https://manhwaindo.com/wp-content/uploads/2021/08/One_Piece_Volume_61_Cover_Japanese.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="One Piece" alt="One Piece" width="258" height="385"/>            </div>
+                            <div class="bigbanner img-blur" style="background-image: url('https://manhwaindo.com/wp-content/uploads/2021/08/One_Piece_Volume_61_Cover_Japanese.jpg');"></div>
+                    </div>
+    </div>
+</div><div class="swiper-slide">
+    <div class="mainslider">
+        <div class="limit">
+            <div class="sliderinfo">
+                <div class="sliderinfolimit">
+                                            <div class="slidlc">
+                            Chapter: 556                        </div>
+                                        <a href="https://manhwaindo.com/series/wind-breaker-idn/">
+                        <span class="name">Wind Breaker Idn</span>
+                        <div class="desc"><p>Jay adalah murid yang sempurna. Dia mendapat nilai A dan dia adalah ketua organisasi mahasiswa. Tapi setelah dipaksa untuk bergabung dengan tim bersepeda sekolah, Kru Hummingbird, ia menemukan dunia baru&#8230;</p>
+</div>
+                    </a>
+                    <div class="meta">
+                        <div class="metas-slider-genres"><span class="metas-genres-values"><a href="https://manhwaindo.com/genres/action/" rel="tag">Action</a> <a href="https://manhwaindo.com/genres/manhwa/" rel="tag">Manhwa</a> <a href="https://manhwaindo.com/genres/shounen/" rel="tag">Shounen</a> <a href="https://manhwaindo.com/genres/sports/" rel="tag">Sports</a></span></div>                    </div>
+                    <div class="start-reading">
+                        <a href="https://manhwaindo.com/series/wind-breaker-idn/">
+                            <span>
+                                Start Reading                                <i class="fas fa-long-arrow-alt-right"></i>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="slidtrithumb">
+                <img post-id="99541" fifu-featured="1" src="https://manhwaindo.com/wp-content/uploads/2021/10/Wind_Breaker.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Wind Breaker Idn" alt="Wind Breaker Idn" title="Wind Breaker Idn" width="580" height="837"/>            </div>
+                            <div class="bigbanner img-blur" style="background-image: url('https://manhwaindo.com/wp-content/uploads/2021/10/Wind_Breaker.webp');" post-id="99541"></div>
+                    </div>
+    </div>
+</div>                    </div>
+                    <div class="paging">
+                        <div class="centerpaging">
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+                                    <div class="home-genres gennom3">
+                        <span class="genre-listx">
+                            <a href="https://manhwaindo.com/genres/" title="View all series in "></a><a href="https://manhwaindo.com/genres/4-koma/" title="View all series in 4-Koma">4-Koma</a><a href="https://manhwaindo.com/genres/actiom/" title="View all series in Actiom">Actiom</a><a href="https://manhwaindo.com/genres/action/" title="View all series in Action">Action</a><a href="https://manhwaindo.com/genres/action-adventure/" title="View all series in Action Adventure">Action Adventure</a><a href="https://manhwaindo.com/genres/actions/" title="View all series in Actions">Actions</a><a href="https://manhwaindo.com/genres/adaptasi/" title="View all series in Adaptasi">Adaptasi</a><a href="https://manhwaindo.com/genres/adaptation/" title="View all series in Adaptation">Adaptation</a>                        </span>
+                        <span class="alman">
+                                                        <a href="https://manhwaindo.com/series">
+                                All Manga                            </a>
+                        </span>
+                    </div>
+                </div>
+<div id="content">
+
+	
+<    <!-- Rekomendasi -->
+    <div id="kln-block" style="display:none"></div>
+    <script>
+    function showKln() {
+        var klnHtml = "<div class=\"ads-wrapper\">\r\n\r\n    <!-- Advertisement Group 1 -->\r\n    <a href=\"https:\/\/koko88.link\/manhwaindo\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/koko88r.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 1\" \/>\r\n    <\/a>\r\n\r\n    <a href=\"https:\/\/cek.to\/manhwahoki\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/img-id.gmbr.pro\/ads\/KLKHKS.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 2\" \/>\r\n    <\/a>\r\n    <br \/>\r\n\r\n    <a href=\"https:\/\/klik.zeus.fun\/Mindo\" rel=\"nofollow noopener\">\r\n        <img src=\"http:\/\/begityu.gmbr.pro\/uploads\/default_134\/kzus.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 3\" \/>\r\n    <\/a>\r\n\r\n    <a href=\"https:\/\/menujupenta.site\/login\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/-go-pen.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 4\" \/>\r\n    <\/a><br \/>\r\n\r\n    <a href=\"https:\/\/akseskaiko.cam\/login\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/-go-kai.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 5\" \/>\r\n    <\/a>\r\n\r\n    <a href=\"https:\/\/terbangrusia.site\/login\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/kenalan-rusia.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 6\" \/>\r\n    <\/a><br \/>\r\n\r\n    <a href=\"https:\/\/heylink.cam\/gaza88\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/Cipta-gz88.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 7\" \/>\r\n    <\/a>\r\n\r\n    <a href=\"https:\/\/vpn89.site\/ratu\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/Hak-r89.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 8\" \/>\r\n    <\/a><br \/>\r\n\r\n    <a href=\"https:\/\/gacor.vin\/manhwabm\" rel=\"nofollow noopener\">\r\n        <img src=\"http:\/\/begityu.gmbr.pro\/uploads\/ads\/BM88---Banner-Iklan-(JPG)-(720x90).gif\" width=\"550\" height=\"68\" alt=\"Advertisement 9\" \/>\r\n    <\/a>\r\n\r\n    <a href=\"https:\/\/klik.top\/manhwa\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/HokiDewa---Banner-Iklan-(JPG)-(728x90).gif\" width=\"550\" height=\"68\" alt=\"Advertisement 10\" \/>\r\n    <\/a><br \/>\r\n\r\n    <!-- Advertisement Group 2 -->\r\n  \r\n\r\n    <a href=\"https:\/\/klik.top\/manhwaindo\" rel=\"nofollow noopener\">\r\n        <img src=\"http:\/\/begityu.gmbr.pro\/uploads\/default_84\/IDKS---Banner-Iklan-(GIF)-(720x90) (3).gif\" width=\"550\" height=\"68\" alt=\"Advertisement 13\" \/>\r\n    <\/a>\r\n\r\n    <a href=\"https:\/\/klik.gg\/mhwindomcd\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/mcdwa.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 14\" \/>\r\n    <\/a><br \/>\r\n\r\n    <a href=\"https:\/\/bergurukecina.fun\/cn7\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/pergi-cina.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 15\" \/>\r\n    <\/a>\r\n\r\n    <a href=\"https:\/\/vpn89.site\/jd89\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/Hak-j89.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 16\" \/>\r\n    <\/a><br \/>\r\n\r\n    <a href=\"https:\/\/heylink.cam\/indo666\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/Cipta-Id666.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 17\" \/>\r\n    <\/a>\r\n\r\n    <a href=\"https:\/\/orangarab.fun\/777\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/77\/pergi-arab.gif\" width=\"550\" height=\"68\" alt=\"Advertisement 18\" \/>\r\n    <\/a><br \/>\r\n\r\n     <a href=\"https:\/\/klik.best\/n0Yeoq\" rel=\"nofollow noopener\">\r\n        <img src=\"http:\/\/begityu.gmbr.pro\/uploads\/default_137\/IBOsport---Banner-Iklan-(GIF)-(720x90).gif\" width=\"550\" height=\"68\" alt=\"Advertisement 12\" \/>\r\n    \r\n<br \/>\r\n\r\n<\/a>\r\n<a href=\"https:\/\/t.ly\/momoplay_manwaindo\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/arn\/momoplay720x90-min.gif\" width=\"550\" height=\"68\" alt=\"#\" \/>\r\n    <\/a>\r\n<a href=\"https:\/\/klik.top\/manind\" rel=\"nofollow noopener\">\r\n        <img src=\"https:\/\/ads.gmbr.pro\/dewa88.gif\" width=\"550\" height=\"68\" alt=\"#\" \/>\r\n    <\/a>\r\n<br \/>\r\n<\/div>\r\n<!-- Responsive Banner (Desktop\/Mobile) -->\r\n<a href=\"https:\/\/cek.to\/manhwaindo36\" rel=\"nofollow noopener\">\r\n    <picture>\r\n        <source media=\"(max-width: 768px)\" srcset=\"https:\/\/ads.gmbr.pro\/Bandar36---Banner-Iklan-(GIF)-(720x180).gif\" \/>\r\n        <img src=\"https:\/\/ads.gmbr.pro\/Bandar36---Banner-Iklan-(GIF)-(1440x90).gif\" width=\"100%\" height=\"auto\" alt=\"Advertisement\" \/>\r\n    <\/picture>\r\n<\/a>\r\n\r\n<div id=\"bg-ssp-6189\"><\/div>\r\n<script>\r\ndocument.addEventListener(\"DOMContentLoaded\", function () {\r\n    var adxContainer = document.getElementById('bg-ssp-6189');\r\n    if (adxContainer) {\r\n        var uniqueId = 'bg-ssp-6189-' + Math.floor(Math.random() * Date.now());\r\n        adxContainer.id = uniqueId;\r\n\r\n        \/\/ Load PubAdX JS hanya satu kali!\r\n        var script = document.createElement('script');\r\n        script.src = \"https:\/\/platform.pubadx.one\/pubadx-ad.js\";\r\n        script.async = true;\r\n        document.body.appendChild(script);\r\n\r\n        script.onload = function() {\r\n            window.pubadxtag = window.pubadxtag || [];\r\n            window.pubadxtag.push({\r\n                zoneid: 6189,\r\n                id: uniqueId,\r\n                wu: window.location.href\r\n            });\r\n        }\r\n    }\r\n});\r\n<\/script>";
+        if (klnHtml) {
+            document.getElementById("kln-block").innerHTML = klnHtml;
+            document.getElementById("kln-block").style.display = "block";
+        }
+        document.removeEventListener('mousemove', showKln);
+        document.removeEventListener('scroll', showKln);
+        document.removeEventListener('keydown', showKln);
+    }
+    document.addEventListener('mousemove', showKln);
+    document.addEventListener('scroll', showKln);
+    document.addEventListener('keydown', showKln);
+    </script>
+
+    <!-- PUBADX: Muncul hanya di halaman dengan ketentuan yang sama -->
+    <script async data-cfasync="false" src="https://platform.pubadx.one/pubadx-ad.js" type="text/javascript"></script>
+    <div id="bg-ssp-6189"></div>
+    <script data-cfasync="false" data-no-optimize="1">
+        document.addEventListener("DOMContentLoaded", function () {
+            var adxContainer = document.getElementById('bg-ssp-6189');
+            if (adxContainer) {
+                var uniqueId = 'bg-ssp-6189-' + Math.floor(Math.random() * Date.now());
+                adxContainer.id = uniqueId;
+
+                setTimeout(function () {
+                    window.pubadxtag = window.pubadxtag || [];
+                    window.pubadxtag.push({
+                        zoneid: 6189,
+                        id: uniqueId,
+                        wu: window.location.href
+                    });
+                }, 50);
+            }
+        });
+    </script>
+    
+
+	
+<div class="wrapper">
+
+    <div class="hotslid">
+        <div class="bixbox hothome full">
+            <div class="releases">
+                <h2>Popular Today</h2>
+            </div>
+            <div class="listupd popularslider">
+                <div class="popconslide">
+                    <div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/become-the-strongest-hero-through-the-cheat-system/" title="Become the Strongest Hero Through the Cheat System">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manga">Manga</span>
+												<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img post-id="330405" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/b/become-the-strongest-hero-through-the-cheat-system/thumbnail-675e74accfc6d.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Become the Strongest Hero Through the Cheat System" alt="Become the Strongest Hero Through the Cheat System" title="Become the Strongest Hero Through the Cheat System"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Become the Strongest Hero Through the Cheat System			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 71</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:80%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">8</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/nano-machine/" title="Nano Machine">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://i1.wp.com/kambingjantan.cc/storage/drive/2iVU7aFKUODkv4hAZuMj2AnAuO1zzj/YfoPGrr4KceIT4cP8kyavCO7wMsLDv.jpg?resize=285,425" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Nano Machine" alt="Nano Machine" width="285" height="425"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Nano Machine			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 273</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:80%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">8</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/solo-leveling-ragnarok/" title="Solo Leveling: Ragnarok">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img post-id="302545" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/s/solo-leveling-ragnarok/thumbnail-66aa570fd633f.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Solo Leveling: Ragnarok" alt="Solo Leveling: Ragnarok" title="Solo Leveling: Ragnarok"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Solo Leveling: Ragnarok			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 50</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:90%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">9.00</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/a-dragonslayers-peerless-regression/" title="A Dragonslayer&#8217;s Peerless Regression">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img post-id="335394" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/a/a-dragonslayers-peerless-regression/thumbnail-6775fc3b2a9f7.jpeg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="A Dragonslayer&#8217;s Peerless Regression" alt="A Dragonslayer&#039;s Peerless Regression" title="A Dragonslayer&#039;s Peerless Regression"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				A Dragonslayer&#8217;s Peerless Regression			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 52</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.00</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/return-of-the-apocalypse-class-death-knight/" title="Return Of The Apocalypse-Class Death Knight">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/r/return-of-the-apocalypse-class-death-knight/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Return Of The Apocalypse-Class Death Knight" alt="Return Of The Apocalypse-Class Death Knight"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Return Of The Apocalypse-Class Death Knight			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 31</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:75%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.5</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/infinite-mage/" title="Infinite Mage">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img post-id="189408" fifu-featured="1" src="https://v1-kj.gmbr.pro/storage/drive/R8Ww70ePvR88TPj8RlqyYYy6nF7MsX/5bwnDHK2891Z8lAImyPhjNqKYgAFyj.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Infinite Mage" alt="Infinite Mage" title="Infinite Mage"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Infinite Mage			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 131</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.00</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/the-player-who-returned-10000-years-later/" title="The Player Who Returned 10,000 Years Later">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img post-id="216248" fifu-featured="1" src="https://cdn-jp-gmbr.gmbr.pro/storage/drive/4Bg8UkYHQhdSE5sVgUPeUJEKe3QImC/jvv481XhRYcpm3kAgPEZuRRaGwYlcg.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Player Who Returned 10,000 Years Later" alt="The Player Who Returned 10,000 Years Later" title="The Player Who Returned 10,000 Years Later"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				The Player Who Returned 10,000 Years Later			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 124</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:76%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.6</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div>                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="postbody">
+
+<div class="bixbox hothome full">
+		<div class="ts-breadcrumb bixbox">
+			<h2>ManhwaIndo - Baca komik Manhwa Bahasa Indonesia</h2><br>
+			<div class="wd-full">
+		<p>
+				<a href="/"><strong>ManhwaIndo</strong> </a> merupakan situs baca komik online dengan koleksi terupdate. Kalian bisa membaca ratusan judul komik (manhwa) yang kami update setiap hari secara gratis, dibalut dengan tampilan modern yang nyaman dan responsif , website ini adalah tempat terbaik untuk kalian yang ingin Baca Manhwa (komik Korea).
+			</p>
+						</div>
+
+		</div>
+	</div>
+	
+	<div class="kln"><img src="https://ads.gmbr.pro/banner_domain_baru_dot_cx-min.png" width="720" height="240" alt="Domain baru manhwaindo" /></div><br/>	<div class="bixbox">
+				<div class="releases">
+			<h2>Project Update</h2>
+							<a class="vl" href="https://manhwaindo.com/project-updates/">View All</a>
+			</div>
+			<div class="listupd">
+			<div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="412382" class="series" href="https://manhwaindo.com/series/the-nameless-flower/" title="The Nameless Flower"><img src="https://begityu.gmbr.pro/uploads/manhwaindocover_49/i440247.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Nameless Flower" alt="The Nameless Flower"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/the-nameless-flower/" title="The Nameless Flower">
+								<h4>The Nameless Flower</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/the-nameless-flower-chapter-35/">Ch. 35</a><span>11 jam ago</span></li><li><a href="https://manhwaindo.com/the-nameless-flower-chapter-34/">Ch. 34</a><span>1 minggu ago</span></li><li><a href="https://manhwaindo.com/the-nameless-flower-chapter-33/">Ch. 33</a><span>1 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="427306" class="series" href="https://manhwaindo.com/series/a-twisted-reunion/" title="A Twisted Reunion"><img src="https://img-id.gmbr.pro/id/manga-images/a/a-twisted-reunion/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="A Twisted Reunion" alt="A Twisted Reunion"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/a-twisted-reunion/" title="A Twisted Reunion">
+								<h4>A Twisted Reunion</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/a-twisted-reunion-chapter-23/">Ch. 23</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/a-twisted-reunion-chapter-22/">Ch. 22</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/a-twisted-reunion-chapter-21/">Ch. 21</a><span>1 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="415631" class="series" href="https://manhwaindo.com/series/frozen-warrior/" title="Frozen Warrior"><img src="https://begityu.gmbr.pro/uploads/frozenwariorcover/Frozen-Warrior-193x278.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Frozen Warrior" alt="Frozen Warrior"/>																					</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/frozen-warrior/" title="Frozen Warrior">
+								<h4>Frozen Warrior</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/frozen-warrior-chapter-30/">Ch. 30</a><span>4 hari ago</span></li><li><a href="https://manhwaindo.com/frozen-warrior-chapter-29/">Ch. 29</a><span>4 hari ago</span></li><li><a href="https://manhwaindo.com/frozen-warrior-chapter-28/">Ch. 28</a><span>4 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="144882" class="series" href="https://manhwaindo.com/series/wind-breaker-nii-satoru-id/" title="Wind Breaker (NII Satoru) ID"><img post-id="144882" fifu-featured="1" src="https://cdn-kj.gmbr.pro/storage/drive/zrNTifcyYejiJYmiDbjAZ9OiHi1hXG/dUVS7m1slfGqKTZXY4CSAeb0TvES4O.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Wind Breaker (NII Satoru) ID" alt="Wind Breaker (NII Satoru)" title="Wind Breaker (NII Satoru)"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/wind-breaker-nii-satoru-id/" title="Wind Breaker (NII Satoru) ID">
+								<h4>Wind Breaker (NII Satoru) ID</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/wind-breaker-nii-satoru-id-chapter-188/">Ch. 188</a><span>5 hari ago</span></li><li><a href="https://manhwaindo.com/wind-breaker-nii-satoru-id-chapter-187/">Ch. 187</a><span>2 minggu ago</span></li><li><a href="https://manhwaindo.com/wind-breaker-nii-satoru-id-chapter-186/">Ch. 186</a><span>3 minggu ago</span></li></ul>						</div>
+					</div>
+				</div>		</div>
+			</div>
+	
+    
+    <div class="bixbox">
+                    <div class="releases">
+                <h2>Latest Update</h2>
+                                <a class="vl" href="https://manhwaindo.com/series/?order=update">
+                    View All                </a>
+            </div>
+            <div class="listupd">
+                <div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="427974" class="series" href="https://manhwaindo.com/series/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken/" title="Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken"><img src="https://img-id.gmbr.pro/id/manga-images/r/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken" alt="Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken"/>							<span class="hot">H</span>							<span class="new">N</span>							</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken/" title="Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken">
+								<h4>Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken</h4>
+							</a>
+													</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="406157" class="series" href="https://manhwaindo.com/series/star-ginseng-store/" title="Star Ginseng Store"><img src="https://img-id.gmbr.pro/id/manga-images/s/star-ginseng-store/thumbnail.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Star Ginseng Store" alt="Star Ginseng Store"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/star-ginseng-store/" title="Star Ginseng Store">
+								<h4>Star Ginseng Store</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/star-ginseng-store-chapter-155/">Ch. 155</a><span>53 menit ago</span></li><li><a href="https://manhwaindo.com/star-ginseng-store-chapter-154/">Ch. 154</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/star-ginseng-store-chapter-153/">Ch. 153</a><span>1 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="394362" class="series" href="https://manhwaindo.com/series/maou-ga-inaka-ni-totsuidara/" title="Maou ga Inaka ni Totsuidara"><img src="https://img-id.gmbr.pro/id/manga-images/m/maou-ga-inaka-ni-totsuidara/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Maou ga Inaka ni Totsuidara" alt="Maou ga Inaka ni Totsuidara"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/maou-ga-inaka-ni-totsuidara/" title="Maou ga Inaka ni Totsuidara">
+								<h4>Maou ga Inaka ni Totsuidara</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/maou-ga-inaka-ni-totsuidara-chapter-22/">Ch. 22</a><span>1 jam ago</span></li><li><a href="https://manhwaindo.com/maou-ga-inaka-ni-totsuidara-chapter-21/">Ch. 21</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/maou-ga-inaka-ni-totsuidara-chapter-20/">Ch. 20</a><span>2 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="297680" class="series" href="https://manhwaindo.com/series/hima-ten/" title="Hima-Ten!"><img post-id="297680" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/h/hima-ten/thumbnail-668cc1cdb23ec.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Hima-Ten!" alt="Hima-Ten!" title="Hima-Ten!"/>																					</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/hima-ten/" title="Hima-Ten!">
+								<h4>Hima-Ten!</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/hima-ten-chapter-44/">Ch. 44</a><span>1 jam ago</span></li><li><a href="https://manhwaindo.com/hima-ten-chapter-43/">Ch. 43</a><span>2 bulan ago</span></li><li><a href="https://manhwaindo.com/hima-ten-chapter-42/">Ch. 42</a><span>2 bulan ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="423660" class="series" href="https://manhwaindo.com/series/full-time-awakening/" title="Full-Time Awakening"><img src="https://img-id.gmbr.pro/id/manga-images/f/full-time-awakening/thumbnail.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Full-Time Awakening" alt="Full-Time Awakening"/>							<span class="hot">H</span>							<span class="new">N</span>							</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/full-time-awakening/" title="Full-Time Awakening">
+								<h4>Full-Time Awakening</h4>
+							</a>
+							<ul class="Manhua"><li><a href="https://manhwaindo.com/full-time-awakening-chapter-12/">Ch. 12</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/full-time-awakening-chapter-11/">Ch. 11</a><span>4 hari ago</span></li><li><a href="https://manhwaindo.com/full-time-awakening-chapter-10/">Ch. 10</a><span>4 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="422987" class="series" href="https://manhwaindo.com/series/3000-nen-fuuinsareshi-jaryuu-chan-to-tomodachi-ni-narimashita/" title="3000-nen Fuuinsareshi Jaryuu-chan to Tomodachi ni Narimashita"><img src="https://img-id.gmbr.pro/id/manga-images/3/3000-nen-fuuinsareshi-jaryuu-chan-to-tomodachi-ni-narimashita/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="3000-nen Fuuinsareshi Jaryuu-chan to Tomodachi ni Narimashita" alt="3000-nen Fuuinsareshi Jaryuu-chan to Tomodachi ni Narimashita"/>							<span class="hot">H</span>							<span class="new">N</span>							</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/3000-nen-fuuinsareshi-jaryuu-chan-to-tomodachi-ni-narimashita/" title="3000-nen Fuuinsareshi Jaryuu-chan to Tomodachi ni Narimashita">
+								<h4>3000-nen Fuuinsareshi Jaryuu-chan to Tomodachi ni Narimashita</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/3000-nen-fuuinsareshi-jaryuu-chan-to-tomodachi-ni-narimashita-chapter-06/">Ch. 06</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/3000-nen-fuuinsareshi-jaryuu-chan-to-tomodachi-ni-narimashita-chapter-05/">Ch. 05</a><span>5 hari ago</span></li><li><a href="https://manhwaindo.com/3000-nen-fuuinsareshi-jaryuu-chan-to-tomodachi-ni-narimashita-chapter-04/">Ch. 04</a><span>2 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="174982" class="series" href="https://manhwaindo.com/series/martial-wild-west/" title="Martial Wild West"><img post-id="174982" fifu-featured="1" src="https://v1-kj.gmbr.pro/storage/drive/MHqWyDiKviJeFTR4kmmBctpYp4GkOT/wtaEChBO0KeTX4mht0jp4AFmaKg86U.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Martial Wild West" alt="Martial Wild West" title="Martial Wild West"/>																					</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/martial-wild-west/" title="Martial Wild West">
+								<h4>Martial Wild West</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/martial-wild-west-chapter-88/">Ch. 88</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/martial-wild-west-chapter-87/">Ch. 87</a><span>1 minggu ago</span></li><li><a href="https://manhwaindo.com/martial-wild-west-chapter-86/">Ch. 86</a><span>2 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="292331" class="series" href="https://manhwaindo.com/series/divine-delivery-id/" title="Divine Delivery ID"><img post-id="292331" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/d/divine-delivery/thumbnail-66643d820a6c1.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Divine Delivery ID" alt="Divine Delivery" title="Divine Delivery"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/divine-delivery-id/" title="Divine Delivery ID">
+								<h4>Divine Delivery ID</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/divine-delivery-id-chapter-74/">Ch. 74</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/divine-delivery-id-chapter-73/">Ch. 73</a><span>1 minggu ago</span></li><li><a href="https://manhwaindo.com/divine-delivery-id-chapter-72/">Ch. 72</a><span>2 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="406900" class="series" href="https://manhwaindo.com/series/tale-of-vengenful-spirits/" title="Tale of Vengenful Spirits"><img src="https://img-id.gmbr.pro/id/manga-images/t/tale-of-vengenful-spirits/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Tale of Vengenful Spirits" alt="Tale of Vengenful Spirits"/>							<span class="hot">H</span>							<span class="new">N</span>							</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/tale-of-vengenful-spirits/" title="Tale of Vengenful Spirits">
+								<h4>Tale of Vengenful Spirits</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/tale-of-vengenful-spirits-chapter-17/">Ch. 17</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/tale-of-vengenful-spirits-chapter-16/">Ch. 16</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/tale-of-vengenful-spirits-chapter-15/">Ch. 15</a><span>4 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="330405" class="series" href="https://manhwaindo.com/series/become-the-strongest-hero-through-the-cheat-system/" title="Become the Strongest Hero Through the Cheat System"><img post-id="330405" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/b/become-the-strongest-hero-through-the-cheat-system/thumbnail-675e74accfc6d.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Become the Strongest Hero Through the Cheat System" alt="Become the Strongest Hero Through the Cheat System" title="Become the Strongest Hero Through the Cheat System"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/become-the-strongest-hero-through-the-cheat-system/" title="Become the Strongest Hero Through the Cheat System">
+								<h4>Become the Strongest Hero Through the Cheat System</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/become-the-strongest-hero-through-the-cheat-system-chapter-71/">Ch. 71</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/become-the-strongest-hero-through-the-cheat-system-chapter-70/">Ch. 70</a><span>13 jam ago</span></li><li><a href="https://manhwaindo.com/become-the-strongest-hero-through-the-cheat-system-chapter-69/">Ch. 69</a><span>1 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="90042" class="series" href="https://manhwaindo.com/series/katainaka-no-ossan-kensei-ni-naru-tada-no-inaka-no-kenjutsu-shihan-datta-no-ni-taisei-shita-deshi-tachi-ga-ore-wo-hottekurenai-ken/" title="Katainaka no Ossan, Kensei ni Naru ~tada no inaka no kenjutsu shihan datta no ni, taisei shita deshi-tachi ga ore wo hottekurenai ken~"><img src="https://i1.wp.com/kambingjantan.cc/storage/drive/Fv9CKj6Kv5Z8EzZ3H2lGuKOFdIXHms/HVqP2jlQsvyZlpcuddt9Gj3922PUqA.jpg?resize=150,210" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Katainaka no Ossan, Kensei ni Naru ~tada no inaka no kenjutsu shihan datta no ni, taisei shita deshi-tachi ga ore wo hottekurenai ken~" alt="Katainaka no Ossan, Kensei ni Naru ~tada no inaka no kenjutsu shihan datta no ni, taisei shita deshi-tachi ga ore wo hottekurenai ken~" width="150" height="210"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/katainaka-no-ossan-kensei-ni-naru-tada-no-inaka-no-kenjutsu-shihan-datta-no-ni-taisei-shita-deshi-tachi-ga-ore-wo-hottekurenai-ken/" title="Katainaka no Ossan, Kensei ni Naru ~tada no inaka no kenjutsu shihan datta no ni, taisei shita deshi-tachi ga ore wo hottekurenai ken~">
+								<h4>Katainaka no Ossan, Kensei ni Naru ~tada no inaka no kenjutsu shihan datta no ni, taisei shita deshi-tachi ga ore wo hottekurenai ken~</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/katainaka-no-ossan-kensei-ni-naru-tada-no-inaka-no-kenjutsu-shihan-datta-no-ni-taisei-shita-deshi-tachi-ga-ore-wo-hottekurenai-ken-chapter-34-2/">Ch. 34.2</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/katainaka-no-ossan-kensei-ni-naru-tada-no-inaka-no-kenjutsu-shihan-datta-no-ni-taisei-shita-deshi-tachi-ga-ore-wo-hottekurenai-ken-chapter-34-1/">Ch. 34.1</a><span>2 bulan ago</span></li><li><a href="https://manhwaindo.com/katainaka-no-ossan-kensei-ni-naru-tada-no-inaka-no-kenjutsu-shihan-datta-no-ni-taisei-shita-deshi-tachi-ga-ore-wo-hottekurenai-ken-chapter-33/">Ch. 33</a><span>2 bulan ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="166924" class="series" href="https://manhwaindo.com/series/killing-killer/" title="Killing Killer"><img post-id="166924" fifu-featured="1" src="https://v1-kj.gmbr.pro/storage/drive/yhZpXTRy28ztQkcxNzyQby7NcEsE0Y/oyMkrwsmzdC1hWr7MwTrqsFj4qnB6J.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Killing Killer" alt="Killing Killer" title="Killing Killer"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/killing-killer/" title="Killing Killer">
+								<h4>Killing Killer</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/killing-killer-chapter-116/">Ch. 116</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/killing-killer-chapter-115/">Ch. 115</a><span>2 bulan ago</span></li><li><a href="https://manhwaindo.com/killing-killer-chapter-114/">Ch. 114</a><span>2 bulan ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="189100" class="series" href="https://manhwaindo.com/series/my-disciples-are-all-big-villains/" title="My Disciples Are All Big Villains"><img post-id="189100" fifu-featured="1" src="https://v1-kj.gmbr.pro/storage/drive/FgJ3f0EArJHVvamQGuQrma3D251sCq/GGig453C3Nb14He0MJbYJmM9ubjjXR.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="My Disciples Are All Big Villains" alt="My Disciples Are All Big Villains" title="My Disciples Are All Big Villains"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/my-disciples-are-all-big-villains/" title="My Disciples Are All Big Villains">
+								<h4>My Disciples Are All Big Villains</h4>
+							</a>
+							<ul class="Manhua"><li><a href="https://manhwaindo.com/my-disciples-are-all-big-villains-chapter-404/">Ch. 404</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/my-disciples-are-all-big-villains-chapter-403/">Ch. 403</a><span>23 jam ago</span></li><li><a href="https://manhwaindo.com/my-disciples-are-all-big-villains-chapter-402/">Ch. 402</a><span>6 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="294202" class="series" href="https://manhwaindo.com/series/ill-retire-after-saving-the-world/" title="I&#8217;ll Retire After Saving the World"><img post-id="294202" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/i/ill-retire-after-saving-the-world/thumbnail-667398b63d3df.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="I&#8217;ll Retire After Saving the World" alt="I&#039;ll Retire After Saving the World" title="I&#039;ll Retire After Saving the World"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/ill-retire-after-saving-the-world/" title="I&#8217;ll Retire After Saving the World">
+								<h4>I&#8217;ll Retire After Saving the World</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/ill-retire-after-saving-the-world-chapter-66/">Ch. 66</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/ill-retire-after-saving-the-world-chapter-65/">Ch. 65</a><span>6 hari ago</span></li><li><a href="https://manhwaindo.com/ill-retire-after-saving-the-world-chapter-64/">Ch. 64</a><span>2 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="302419" class="series" href="https://manhwaindo.com/series/isshiki-san-wa-koi-wo-shiritai/" title="Isshiki-san wa Koi wo shiritai."><img post-id="302419" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/i/isshiki-san-wa-koi-wo-shiritai/thumbnail-66a9b9171a3f6.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Isshiki-san wa Koi wo shiritai." alt="Isshiki-san wa Koi wo shiritai." title="Isshiki-san wa Koi wo shiritai."/>																					</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/isshiki-san-wa-koi-wo-shiritai/" title="Isshiki-san wa Koi wo shiritai.">
+								<h4>Isshiki-san wa Koi wo shiritai.</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/isshiki-san-wa-koi-wo-shiritai-chapter-12/">Ch. 12</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/isshiki-san-wa-koi-wo-shiritai-chapter-11-5/">Ch. 11.5</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/isshiki-san-wa-koi-wo-shiritai-chapter-11/">Ch. 11</a><span>1 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="192268" class="series" href="https://manhwaindo.com/series/kanojo-no-imouto-to-kisu-wo-shita/" title="Kanojo no Imouto to Kisu wo Shita"><img post-id="192268" fifu-featured="1" src="https://v1-kj.gmbr.pro/storage/drive/EArRkE2Om82uYl4Zjr8iVD45on8pLI/x0F0xpisq3kRD5k3zhlCXF86sNbr79.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Kanojo no Imouto to Kisu wo Shita" alt="Kanojo no Imouto to Kisu wo Shita" title="Kanojo no Imouto to Kisu wo Shita"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/kanojo-no-imouto-to-kisu-wo-shita/" title="Kanojo no Imouto to Kisu wo Shita">
+								<h4>Kanojo no Imouto to Kisu wo Shita</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/kanojo-no-imouto-to-kisu-wo-shita-chapter-14/">Ch. 14</a><span>3 jam ago</span></li><li><a href="https://manhwaindo.com/kanojo-no-imouto-to-kisu-wo-shita-chapter-13/">Ch. 13</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/kanojo-no-imouto-to-kisu-wo-shita-chapter-12-4/">Ch. 12.4</a><span>1 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="235324" class="series" href="https://manhwaindo.com/series/the-unyielding-will-to-die/" title="The Unyielding Will to Die"><img post-id="235324" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/t/the-unyielding-will-to-die/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Unyielding Will to Die" alt="The Unyielding Will to Die" title="The Unyielding Will to Die"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/the-unyielding-will-to-die/" title="The Unyielding Will to Die">
+								<h4>The Unyielding Will to Die</h4>
+							</a>
+							<ul class="Manhua"><li><a href="https://manhwaindo.com/the-unyielding-will-to-die-chapter-84/">Ch. 84</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/the-unyielding-will-to-die-chapter-83/">Ch. 83</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/the-unyielding-will-to-die-chapter-82/">Ch. 82</a><span>2 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="269173" class="series" href="https://manhwaindo.com/series/job-changing-for-the-entire-population-the-jobless-me-will-terminate-the-gods-god-killer/" title="Job Changing for the Entire Population: The Jobless Me Will Terminate the Gods (God Killer)"><img post-id="269173" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/j/job-changing-for-the-entire-population-the-jobless-me-will-terminate-the-gods-god-killer/thumbnail.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Job Changing for the Entire Population: The Jobless Me Will Terminate the Gods (God Killer)" alt="Job Changing for the Entire Population: The Jobless Me Will Terminate the Gods (God Killer)" title="Job Changing for the Entire Population: The Jobless Me Will Terminate the Gods (God Killer)"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/job-changing-for-the-entire-population-the-jobless-me-will-terminate-the-gods-god-killer/" title="Job Changing for the Entire Population: The Jobless Me Will Terminate the Gods (God Killer)">
+								<h4>Job Changing for the Entire Population: The Jobless Me Will Terminate the Gods (God Killer)</h4>
+							</a>
+							<ul class="Manhua"><li><a href="https://manhwaindo.com/job-changing-for-the-entire-population-the-jobless-me-will-terminate-the-gods-god-killer-chapter-66/">Ch. 66</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/job-changing-for-the-entire-population-the-jobless-me-will-terminate-the-gods-god-killer-chapter-65/">Ch. 65</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/job-changing-for-the-entire-population-the-jobless-me-will-terminate-the-gods-god-killer-chapter-64/">Ch. 64</a><span>1 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="314493" class="series" href="https://manhwaindo.com/series/irozuku-monochrome/" title="Irozuku Monochrome"><img post-id="314493" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/i/irozuku-monochrome/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Irozuku Monochrome" alt="Irozuku Monochrome" title="Irozuku Monochrome"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/irozuku-monochrome/" title="Irozuku Monochrome">
+								<h4>Irozuku Monochrome</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/irozuku-monochrome-chapter-39/">Ch. 39</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/irozuku-monochrome-chapter-38/">Ch. 38</a><span>2 hari ago</span></li><li><a href="https://manhwaindo.com/irozuku-monochrome-chapter-37/">Ch. 37</a><span>3 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="296600" class="series" href="https://manhwaindo.com/series/exorcist-no-kiyoshi-kun/" title="Exorcist no Kiyoshi-kun"><img post-id="296600" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/e/exorcist-no-kiyoshi-kun/thumbnail-6684da7349045.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Exorcist no Kiyoshi-kun" alt="Exorcist no Kiyoshi-kun" title="Exorcist no Kiyoshi-kun"/>																					</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/exorcist-no-kiyoshi-kun/" title="Exorcist no Kiyoshi-kun">
+								<h4>Exorcist no Kiyoshi-kun</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/exorcist-no-kiyoshi-kun-chapter-52/">Ch. 52</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/exorcist-no-kiyoshi-kun-chapter-51/">Ch. 51</a><span>1 bulan ago</span></li><li><a href="https://manhwaindo.com/exorcist-no-kiyoshi-kun-chapter-50/">Ch. 50</a><span>1 bulan ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="75684" class="series" href="https://manhwaindo.com/series/that-girl-is-cute-but-dangerous/" title="That Girl Is Cute… But Dangerous?"><img src="https://begityu.gmbr.pro/uploads/Thatgirliscutebutdangerouspp/cute-but-danger.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="That Girl Is Cute… But Dangerous?" alt="That Girl Is Cute… But Dangerous?"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/that-girl-is-cute-but-dangerous/" title="That Girl Is Cute… But Dangerous?">
+								<h4>That Girl Is Cute… But Dangerous?</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/that-girl-is-cute-but-dangerous-chapter-79/">Ch. 79</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/that-girl-is-cute-but-dangerous-chapter-78/">Ch. 78</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/that-girl-is-cute-but-dangerous-chapter-77/">Ch. 77</a><span>2 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="274965" class="series" href="https://manhwaindo.com/series/a-story-about-smoking-at-the-back-of-the-supermarket/" title="A Story About Smoking at the Back of the Supermarket"><img post-id="274965" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/a/a-story-about-smoking-at-the-back-of-the-supermarket/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="A Story About Smoking at the Back of the Supermarket" alt="A Story About Smoking at the Back of the Supermarket" title="A Story About Smoking at the Back of the Supermarket"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/a-story-about-smoking-at-the-back-of-the-supermarket/" title="A Story About Smoking at the Back of the Supermarket">
+								<h4>A Story About Smoking at the Back of the Supermarket</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/a-story-about-smoking-at-the-back-of-the-supermarket-chapter-19/">Ch. 19</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/a-story-about-smoking-at-the-back-of-the-supermarket-chapter-18/">Ch. 18</a><span>2 minggu ago</span></li><li><a href="https://manhwaindo.com/a-story-about-smoking-at-the-back-of-the-supermarket-chapter-17/">Ch. 17</a><span>3 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="369748" class="series" href="https://manhwaindo.com/series/the-necromancer-familys-young-heir/" title="The Necromancer Family&#8217;s Young Heir"><img src="https://img-id.gmbr.pro/id/manga-images/t/the-necromancer-familys-young-heir/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Necromancer Family&#8217;s Young Heir" alt="The Necromancer Family&#8217;s Young Heir"/>							<span class="hot">H</span>							<span class="new">N</span>							</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/the-necromancer-familys-young-heir/" title="The Necromancer Family&#8217;s Young Heir">
+								<h4>The Necromancer Family&#8217;s Young Heir</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/the-necromancer-familys-young-heir-chapter-34/">Ch. 34</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/the-necromancer-familys-young-heir-chapter-33/">Ch. 33</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/the-necromancer-familys-young-heir-chapter-32/">Ch. 32</a><span>5 hari ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="340886" class="series" href="https://manhwaindo.com/series/destined-murderer/" title="Destined Murderer"><img post-id="340886" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/d/destined-murderer/thumbnail-678cb54d06f42.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Destined Murderer" alt="Destined Murderer" title="Destined Murderer"/>														<span class="new">N</span>							</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/destined-murderer/" title="Destined Murderer">
+								<h4>Destined Murderer</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/destined-murderer-chapter-08/">Ch. 08</a><span>4 jam ago</span></li><li><a href="https://manhwaindo.com/destined-murderer-chapter-07/">Ch. 07</a><span>2 hari ago</span></li><li><a href="https://manhwaindo.com/destined-murderer-chapter-06/">Ch. 06</a><span>1 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="289183" class="series" href="https://manhwaindo.com/series/the-heavenly-demon-will-give-you-a-massage/" title="The Heavenly Demon Will Give You a Massage"><img post-id="289183" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/t/the-heavenly-demon-will-give-you-a-massage/thumbnail-6646fb95b613b.jpeg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Heavenly Demon Will Give You a Massage" alt="The Heavenly Demon Will Give You a Massage" title="The Heavenly Demon Will Give You a Massage"/>																					</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/the-heavenly-demon-will-give-you-a-massage/" title="The Heavenly Demon Will Give You a Massage">
+								<h4>The Heavenly Demon Will Give You a Massage</h4>
+							</a>
+							<ul class="Manhwa"><li><a href="https://manhwaindo.com/the-heavenly-demon-will-give-you-a-massage-chapter-68/">Ch. 68</a><span>5 jam ago</span></li><li><a href="https://manhwaindo.com/the-heavenly-demon-will-give-you-a-massage-chapter-67/">Ch. 67</a><span>1 bulan ago</span></li><li><a href="https://manhwaindo.com/the-heavenly-demon-will-give-you-a-massage-chapter-66/">Ch. 66</a><span>1 bulan ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="242663" class="series" href="https://manhwaindo.com/series/arakure-ojousama-wa-monmon-shiteiru/" title="Arakure Ojousama Wa MonMon Shiteiru"><img post-id="242663" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/a/arakure-ojousama-wa-monmon-shiteiru/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Arakure Ojousama Wa MonMon Shiteiru" alt="Arakure Ojousama Wa MonMon Shiteiru" title="Arakure Ojousama Wa MonMon Shiteiru"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/arakure-ojousama-wa-monmon-shiteiru/" title="Arakure Ojousama Wa MonMon Shiteiru">
+								<h4>Arakure Ojousama Wa MonMon Shiteiru</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/arakure-ojousama-wa-monmon-shiteiru-chapter-46/">Ch. 46</a><span>5 jam ago</span></li><li><a href="https://manhwaindo.com/arakure-ojousama-wa-monmon-shiteiru-chapter-45/">Ch. 45</a><span>1 hari ago</span></li><li><a href="https://manhwaindo.com/arakure-ojousama-wa-monmon-shiteiru-chapter-44/">Ch. 44</a><span>8 bulan ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="85539" class="series" href="https://manhwaindo.com/series/marriage-gray/" title="Marriage Gray"><img src="https://i1.wp.com/kambingjantan.cc/storage/drive/y8WUvTjolHikmufF4o1M81Nu4u32um/0ocf0n201A8o1W1WbhA3wRKrYP75Pc.jpg?resize=150,210" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Marriage Gray" alt="Marriage Gray" width="150" height="210"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/marriage-gray/" title="Marriage Gray">
+								<h4>Marriage Gray</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/marriage-gray-chapter-78/">Ch. 78</a><span>5 jam ago</span></li><li><a href="https://manhwaindo.com/marriage-gray-chapter-77/">Ch. 77</a><span>5 jam ago</span></li><li><a href="https://manhwaindo.com/marriage-gray-chapter-76/">Ch. 76</a><span>5 jam ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="402758" class="series" href="https://manhwaindo.com/series/return-from-the-abyss/" title="Return From The Abyss"><img src="https://img-id.gmbr.pro/id/manga-images/r/return-from-the-abyss/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Return From The Abyss" alt="Return From The Abyss"/>							<span class="hot">H</span>							<span class="new">N</span>							</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/return-from-the-abyss/" title="Return From The Abyss">
+								<h4>Return From The Abyss</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/return-from-the-abyss-chapter-34/">Ch. 34</a><span>5 jam ago</span></li><li><a href="https://manhwaindo.com/return-from-the-abyss-chapter-33/">Ch. 33</a><span>1 minggu ago</span></li><li><a href="https://manhwaindo.com/return-from-the-abyss-chapter-32/">Ch. 32</a><span>2 minggu ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="26990" class="series" href="https://manhwaindo.com/series/boukensha-license-o-hakudatsu-sareta-ossan-dakedo-manamusume-ga-dekita-no-de-nonbiri-jinsei/" title="Boukensha License o Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei"><img src="https://i1.wp.com/kambingjantan.cc/storage/drive/mdBfkjQJOfsUQPHLbddDqrcOqT1gca/mqqoq5GYuSseCCdUqN9dAUR0I4YwCx.jpg?resize=150,210" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Boukensha License o Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei" alt="Boukensha License o Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei" width="150" height="210"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/boukensha-license-o-hakudatsu-sareta-ossan-dakedo-manamusume-ga-dekita-no-de-nonbiri-jinsei/" title="Boukensha License o Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei">
+								<h4>Boukensha License o Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei</h4>
+							</a>
+							<ul class="Manga"><li><a href="https://manhwaindo.com/boukensha-license-o-hakudatsu-sareta-ossan-dakedo-manamusume-ga-dekita-no-de-nonbiri-jinsei-chapter-51/">Ch. 51</a><span>6 jam ago</span></li><li><a href="https://manhwaindo.com/boukensha-license-o-hakudatsu-sareta-ossan-dakedo-manamusume-ga-dekita-no-de-nonbiri-jinsei-chapter-50/">Ch. 50</a><span>7 bulan ago</span></li><li><a href="https://manhwaindo.com/boukensha-license-o-hakudatsu-sareta-ossan-dakedo-manamusume-ga-dekita-no-de-nonbiri-jinsei-chapter-49/">Ch. 49</a><span>7 bulan ago</span></li></ul>						</div>
+					</div>
+				</div><div class="utao">
+					<div class="uta">
+						<div class="imgu">
+							<a rel="268118" class="series" href="https://manhwaindo.com/series/in-the-face-of-mental-illness-ghosts-are-nothing/" title="In the Face of Mental Illness Ghosts Are Nothing"><img post-id="268118" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/i/in-the-face-of-mental-illness-ghosts-are-nothing/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="In the Face of Mental Illness Ghosts Are Nothing" alt="In the Face of Mental Illness Ghosts Are Nothing" title="In the Face of Mental Illness Ghosts Are Nothing"/>							<span class="hot">H</span>														</a>
+						</div>
+						<div class="luf">
+							<a class="series" href="https://manhwaindo.com/series/in-the-face-of-mental-illness-ghosts-are-nothing/" title="In the Face of Mental Illness Ghosts Are Nothing">
+								<h4>In the Face of Mental Illness Ghosts Are Nothing</h4>
+							</a>
+							<ul class="Manhua"><li><a href="https://manhwaindo.com/in-the-face-of-mental-illness-ghosts-are-nothing-chapter-123/">Ch. 123</a><span>6 jam ago</span></li><li><a href="https://manhwaindo.com/in-the-face-of-mental-illness-ghosts-are-nothing-chapter-122/">Ch. 122</a><span>8 jam ago</span></li><li><a href="https://manhwaindo.com/in-the-face-of-mental-illness-ghosts-are-nothing-chapter-121/">Ch. 121</a><span>2 minggu ago</span></li></ul>						</div>
+					</div>
+				</div>                <div class="hpage">
+                                                                                        <a href="https://manhwaindo.com/page/2" class="r">
+                            Next <i class="fa fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                                    </div>
+            </div>
+            </div>
+		        <div class="bixbox">
+            <div class="releases"><h2>Recommendation</h2></div>
+            <div class="series-gen">
+                                    <ul class="nav-tabs">
+                                                            <li class="active"><a href="#series-967">Demon</a></li>
+                                                                <li><a href="#series-407">History</a></li>
+                                                                <li><a href="#series-11">Romance</a></li>
+                                                                <li><a href="#series-13">Shounen</a></li>
+                                                                <li><a href="#series-4538">Showbiz</a></li>
+                                                        </ul>
+                        <div class="listupd">
+                                                            <div id="series-967" class="tab-pane active">
+                                    <div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/the-hidden-cubs-of-the-lastboss-a-former-corporate-programmer-reincarnated-in-a-demon-kings-castle-is-free-to-develop-a-magic-code-at-will/" title="The Hidden Cubs of the Lastboss ~A Former Corporate Programmer Reincarnated in a Demon King&#8217;s Castle Is Free to Develop a “Magic Code” at Will.~">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manga">Manga</span>
+												<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/t/the-hidden-cubs-of-the-lastboss-a-former-corporate-programmer-reincarnated-in-a-demon-kings-castle-is-free-to-develop-a-magic-code-at-will/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Hidden Cubs of the Lastboss ~A Former Corporate Programmer Reincarnated in a Demon King&#8217;s Castle Is Free to Develop a “Magic Code” at Will.~" alt="The Hidden Cubs of the Lastboss ~A Former Corporate Programmer Reincarnated in a Demon King&#8217;s Castle Is Free to Develop a “Magic Code” at Will.~"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				The Hidden Cubs of the Lastboss ~A Former Corporate Programmer Reincarnated in a Demon King&#8217;s Castle Is Free to Develop a “Magic Code” at Will.~			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 06</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:78%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.8</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/tutorial-tower-of-the-advanced-player-id/" title="Tutorial Tower Of The Advanced Player ID">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img post-id="236297" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/t/tutorial-tower-of-the-advanced-player-id/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Tutorial Tower Of The Advanced Player ID" alt="Tutorial Tower Of The Advanced Player ID" title="Tutorial Tower Of The Advanced Player ID"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Tutorial Tower Of The Advanced Player ID			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 223</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:80%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">8</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/king-from-hell/" title="King From Hell">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manga">Manga</span>
+															<img post-id="225353" fifu-featured="1" src="https://cdn-jp-gmbr.gmbr.pro/storage/drive/65Sb0j0k50HH6njpBKvKTNbkKVOYbx/m8h1oVcrCJvVe5klNO1hG2o6MQLtQg.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="King From Hell" alt="King From Hell" title="King From Hell"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				King From Hell			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 06</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/demonic-evolution/" title="Demonic Evolution">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhua">Manhua</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+														<img post-id="221847" fifu-featured="1" src="https://cdn-jp-gmbr.gmbr.pro/storage/drive/IoVq8lfiRkezXhdecsqaHVR10N6Wa9/7e87lfW1WeYax1cLxt7n6K0CflBo93.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Demonic Evolution" alt="Demonic Evolution" title="Demonic Evolution"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Demonic Evolution			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 58</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.00</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/the-player-who-returned-10000-years-later/" title="The Player Who Returned 10,000 Years Later">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img post-id="216248" fifu-featured="1" src="https://cdn-jp-gmbr.gmbr.pro/storage/drive/4Bg8UkYHQhdSE5sVgUPeUJEKe3QImC/jvv481XhRYcpm3kAgPEZuRRaGwYlcg.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Player Who Returned 10,000 Years Later" alt="The Player Who Returned 10,000 Years Later" title="The Player Who Returned 10,000 Years Later"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				The Player Who Returned 10,000 Years Later			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 124</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:76%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.6</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div>                                </div>
+                                                            <div id="series-407" class="tab-pane">
+                                    <div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/hey-prince/" title="Hey, Prince!">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+														<img src="https://i1.wp.com/kambingjantan.cc/storage/drive/yoghHWXhY1M6O3k73kogbwFJg7iynJ/kuzv473qUQfTIB5E8yg3DtN895Z9px.jpg?resize=285,425" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Hey, Prince!" alt="Hey, Prince!" width="285" height="425"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Hey, Prince!			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 01</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:78%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.8</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div>                                </div>
+                                                            <div id="series-11" class="tab-pane">
+                                    <div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken/" title="Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manga">Manga</span>
+												<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/r/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken" alt="Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken			</div>
+			<div class="adds">
+												<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:75%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.5</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/the-villainess-i-possessed-is-raising-hell/" title="The Villainess I Possessed Is Raising Hell">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/v/villain-yang-kerasukan-iblis/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Villainess I Possessed Is Raising Hell" alt="The Villainess I Possessed Is Raising Hell"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				The Villainess I Possessed Is Raising Hell			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 3</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:75%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.5</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/the-101st-love-confession/" title="The 101st Love Confession">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/t/the-101st-love-confession/thumbnail.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The 101st Love Confession" alt="The 101st Love Confession"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				The 101st Love Confession			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 02</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/saeki-san-wa-nemutteru/" title="Saeki-san wa Nemutteru">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manga">Manga</span>
+												<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/s/saeki-san-wa-nemutteru/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Saeki-san wa Nemutteru" alt="Saeki-san wa Nemutteru"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Saeki-san wa Nemutteru			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 19</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:75%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.5</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/a-twisted-reunion/" title="A Twisted Reunion">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/a/a-twisted-reunion/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="A Twisted Reunion" alt="A Twisted Reunion"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				A Twisted Reunion			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 23</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:80%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">8</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div>                                </div>
+                                                            <div id="series-13" class="tab-pane">
+                                    <div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/saeki-san-wa-nemutteru/" title="Saeki-san wa Nemutteru">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manga">Manga</span>
+												<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/s/saeki-san-wa-nemutteru/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Saeki-san wa Nemutteru" alt="Saeki-san wa Nemutteru"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Saeki-san wa Nemutteru			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 19</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:75%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.5</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/kurotsuki-no-yaergnacht/" title="Kurotsuki no Yaergnacht">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manga">Manga</span>
+												<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/k/kurotsuki-no-yaergnacht/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Kurotsuki no Yaergnacht" alt="Kurotsuki no Yaergnacht"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Kurotsuki no Yaergnacht			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 09</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:75%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.5</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/hero-kariel/" title="Hero Kariel">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/h/hero-kariel/thumbnail.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Hero Kariel" alt="Hero Kariel"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Hero Kariel			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 06</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:74%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.4</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/my-wife-is-actually-the-demon-cult-leader/" title="My Wife is Actually the Demon Cult Leader">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhua">Manhua</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/m/my-wife-is-actually-the-demon-cult-leader/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="My Wife is Actually the Demon Cult Leader" alt="My Wife is Actually the Demon Cult Leader"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				My Wife is Actually the Demon Cult Leader			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 07</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:78%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.8</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/i-use-a-top-tier-system-to-reshape-the-world/" title="I Use a Top-Tier System to Reshape the World">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhua">Manhua</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/i/i-use-a-top-tier-system-to-reshape-the-world/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="I Use a Top-Tier System to Reshape the World" alt="I Use a Top-Tier System to Reshape the World"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				I Use a Top-Tier System to Reshape the World			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 06</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:75%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7.5</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div>                                </div>
+                                                            <div id="series-4538" class="tab-pane">
+                                    <div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/became-the-leader-of-a-girl-group-destined-to-fail/" title="Became The Leader of a Girl Group Destined To Fail">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/b/became-the-leader-of-a-girl-group-destined-to-fail/thumbnail.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Became The Leader of a Girl Group Destined To Fail" alt="Became The Leader of a Girl Group Destined To Fail"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Became The Leader of a Girl Group Destined To Fail			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 26</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:80%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">8</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/my-favorite-savior-girl/" title="My Favorite Savior Girl">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://img-id.gmbr.pro/id/manga-images/m/my-favorite-savior-girl/thumbnail.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="My Favorite Savior Girl" alt="My Favorite Savior Girl"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				My Favorite Savior Girl			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 45</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/genius-idols-celebrity-strategy/" title="Genius Idol&#8217;s Celebrity Strategy">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+														<img post-id="338766" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/g/genius-idols-celebrity-strategy/thumbnail-6787a4901dccd.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Genius Idol&#8217;s Celebrity Strategy" alt="Genius Idol's Celebrity Strategy" title="Genius Idol's Celebrity Strategy"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Genius Idol&#8217;s Celebrity Strategy			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 5</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/mave-another-world/" title="MAVE: Another World">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+														<img post-id="334486" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/m/mave-another-world/thumbnail-6771fdd2add94.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="MAVE: Another World" alt="MAVE: Another World" title="MAVE: Another World"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				MAVE: Another World			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 25</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://manhwaindo.com/series/giant-junior/" title="Giant Junior">
+		<div class="limit">
+			<div class="ply"></div>
+			<span class="status Completed">Completed</span>								<span class="typename Manhwa">Manhwa</span>
+												<span class="colored"><i class="fas fa-palette"></i> Color</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img post-id="329345" fifu-featured="1" src="https://img-id.gmbr.pro/uploads/manga-images/g/giant-junior/thumbnail-67591f098723b.jpeg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Giant Junior" alt="Giant Junior" title="Giant Junior"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Giant Junior			</div>
+			<div class="adds">
+				<div class="epxs">Chapter 60</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:70%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">7</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div>                                </div>
+                                                    </div>
+                    	        </div>
+            </div>
+        	<div class="bixbox">
+		<div class="releases blog"><h3>Blog</h3><a class="vl" href="https://manhwaindo.com/blog/">View All</a></div>
+		<div class="bloglist">
+		<article class="blogbox hentry" itemscope="itemscope" itemtype="http://schema.org/CreativeWork">
+	<div class="innerblog">
+		<div class="thumb">
+			<a href="https://manhwaindo.com/blog/bookmark-hilang/" title="Bookmark Hilang?" itemprop="url">
+											</a>
+		</div>
+		<div class="infoblog">
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://manhwaindo.com/blog/bookmark-hilang/" title="Bookmark Hilang?" itemprop="url">
+						Bookmark Hilang?					</a>
+				</h2>
+			</header>
+			<div class="entry-content" itemprop="text">
+				<p>Halo semua. Kamu kehilangan daftar bookmark yang sudah kamu buat?. Terkait ini kami mohon maaf karena berganti nya alamat manhwaindo yang tadi nya https://manhwaindo.net/ ke https://manhwaindo.net/ bookmark yang sudah kamu&#8230;</p>
+			</div>
+			<div class="entry-meta">
+					<span class="author vcard"><i class="far fa-user"></i> <i class="fn">lilitayase</i></span>  ·  <span><i class="far fa-clock"></i> <time itemprop="datePublished" datetime="2024-03-20T15:57:10+07:00" class="updated">Maret 20, 2024</time></span>
+				<span class="hide"><time itemprop="dateModified" datetime="2024-03-20T15:57:10+07:00">Maret 20, 2024</time></span>
+			</div>
+		</div>
+	</div>
+</article><article class="blogbox hentry" itemscope="itemscope" itemtype="http://schema.org/CreativeWork">
+	<div class="innerblog">
+		<div class="thumb">
+			<a href="https://manhwaindo.com/blog/apk/" title="Apk" itemprop="url">
+				<img width="150" height="150" src="https://manhwaindo.com/wp-content/uploads/2023/07/smartmockups_lk5ajpuw-removebg-preview-150x150.png" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Apk" title="Apk" itemprop="image" title="Apk" decoding="async" loading="lazy" />							</a>
+		</div>
+		<div class="infoblog">
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://manhwaindo.com/blog/apk/" title="Apk" itemprop="url">
+						Apk					</a>
+				</h2>
+			</header>
+			<div class="entry-content" itemprop="text">
+				<p>kalian bisa download apk manhwaindo bisa melalui link dibawah Playstore &nbsp; Jika ada bug dan saran silahkan tinggalkan komentar dibawah.</p>
+			</div>
+			<div class="entry-meta">
+					<span class="author vcard"><i class="far fa-user"></i> <i class="fn">lilitayase</i></span>  ·  <span><i class="far fa-clock"></i> <time itemprop="datePublished" datetime="2023-07-16T17:31:06+07:00" class="updated">Juli 16, 2023</time></span>
+				<span class="hide"><time itemprop="dateModified" datetime="2025-01-02T18:55:38+07:00">Januari 2, 2025</time></span>
+			</div>
+		</div>
+	</div>
+</article><article class="blogbox hentry" itemscope="itemscope" itemtype="http://schema.org/CreativeWork">
+	<div class="innerblog">
+		<div class="thumb">
+			<a href="https://manhwaindo.com/blog/penghapusan-judul-lagi/" title="Penghapusan Judul (lagi?)" itemprop="url">
+				<img width="150" height="150" src="https://manhwaindo.com/wp-content/uploads/2022/04/sonna-150x150.jpeg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Penghapusan Judul (lagi?)" title="Penghapusan Judul (lagi?)" itemprop="image" title="Penghapusan Judul (lagi?)" decoding="async" loading="lazy" />							</a>
+		</div>
+		<div class="infoblog">
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://manhwaindo.com/blog/penghapusan-judul-lagi/" title="Penghapusan Judul (lagi?)" itemprop="url">
+						Penghapusan Judul (lagi?)					</a>
+				</h2>
+			</header>
+			<div class="entry-content" itemprop="text">
+				<p>Just info karena ada surat cinta dari pihak legal indonya beberapa judul dibawah bakal dihapus. Untuk baca judul yang terhapus kamu bisa cek legalnya ya xixi Touch My Little Brother&#8230;</p>
+			</div>
+			<div class="entry-meta">
+					<span class="author vcard"><i class="far fa-user"></i> <i class="fn">lilitayase</i></span>  ·  <span><i class="far fa-clock"></i> <time itemprop="datePublished" datetime="2022-04-28T08:45:40+07:00" class="updated">April 28, 2022</time></span>
+				<span class="hide"><time itemprop="dateModified" datetime="2022-04-28T08:45:40+07:00">April 28, 2022</time></span>
+			</div>
+		</div>
+	</div>
+</article><article class="blogbox hentry" itemscope="itemscope" itemtype="http://schema.org/CreativeWork">
+	<div class="innerblog">
+		<div class="thumb">
+			<a href="https://manhwaindo.com/blog/penghapusan-judul-jilid-3-kawan/" title="Penghapusan Judul Jilid 3 kawan" itemprop="url">
+											</a>
+		</div>
+		<div class="infoblog">
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://manhwaindo.com/blog/penghapusan-judul-jilid-3-kawan/" title="Penghapusan Judul Jilid 3 kawan" itemprop="url">
+						Penghapusan Judul Jilid 3 kawan					</a>
+				</h2>
+			</header>
+			<div class="entry-content" itemprop="text">
+				<p>Berikut bunyi nya. Kami dengan ini meminta saudara melakukan take down atas judul-judul di bawah ini dengan cara penghapusan secara keseluruhan dan tidak menyimpan secara publik maupun privat, tidak hanya&#8230;</p>
+			</div>
+			<div class="entry-meta">
+					<span class="author vcard"><i class="far fa-user"></i> <i class="fn">lilitayase</i></span>  ·  <span><i class="far fa-clock"></i> <time itemprop="datePublished" datetime="2021-12-14T13:50:17+07:00" class="updated">Desember 14, 2021</time></span>
+				<span class="hide"><time itemprop="dateModified" datetime="2021-12-14T13:50:41+07:00">Desember 14, 2021</time></span>
+			</div>
+		</div>
+	</div>
+</article><article class="blogbox hentry" itemscope="itemscope" itemtype="http://schema.org/CreativeWork">
+	<div class="innerblog">
+		<div class="thumb">
+			<a href="https://manhwaindo.com/blog/penghapusan-judul-v2/" title="Penghapusan Judul v2" itemprop="url">
+											</a>
+		</div>
+		<div class="infoblog">
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://manhwaindo.com/blog/penghapusan-judul-v2/" title="Penghapusan Judul v2" itemprop="url">
+						Penghapusan Judul v2					</a>
+				</h2>
+			</header>
+			<div class="entry-content" itemprop="text">
+				<p>1.SSS class revival hunter, sebagaimana dapat diakses pada link:http://manhwaindo.id/series/sss-class-revival-hunter/ 2.Daddy, i don&#8217;t want to marry, sebagaimana dapat diakses pada link http://manhwaindo.id/series/daddy-i-dont-want-to-marry/ 3.Taming master, sebagaimana dapat diakses pada link: http://manhwaindo.id/series/taming-master/ 4. Lord of money,&#8230;</p>
+			</div>
+			<div class="entry-meta">
+					<span class="author vcard"><i class="far fa-user"></i> <i class="fn">lilitayase</i></span>  ·  <span><i class="far fa-clock"></i> <time itemprop="datePublished" datetime="2021-08-31T12:30:39+07:00" class="updated">Agustus 31, 2021</time></span>
+				<span class="hide"><time itemprop="dateModified" datetime="2021-08-31T12:30:39+07:00">Agustus 31, 2021</time></span>
+			</div>
+		</div>
+	</div>
+</article><article class="blogbox hentry" itemscope="itemscope" itemtype="http://schema.org/CreativeWork">
+	<div class="innerblog">
+		<div class="thumb">
+			<a href="https://manhwaindo.com/blog/request/" title="Request (?)" itemprop="url">
+											</a>
+		</div>
+		<div class="infoblog">
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://manhwaindo.com/blog/request/" title="Request (?)" itemprop="url">
+						Request (?)					</a>
+				</h2>
+			</header>
+			<div class="entry-content" itemprop="text">
+							</div>
+			<div class="entry-meta">
+					<span class="author vcard"><i class="far fa-user"></i> <i class="fn">lilitayase</i></span>  ·  <span><i class="far fa-clock"></i> <time itemprop="datePublished" datetime="2021-08-20T16:07:17+07:00" class="updated">Agustus 20, 2021</time></span>
+				<span class="hide"><time itemprop="dateModified" datetime="2021-08-20T16:07:17+07:00">Agustus 20, 2021</time></span>
+			</div>
+		</div>
+	</div>
+</article>		</div>
+</div>
+</div>
+
+<div id="sidebar">
+					
+</div></div>
+</div>
+<div id="footer">
+	<footer id="colophon" class="site-footer" itemscope="itemscope" itemtype="http://schema.org/WPFooter" role="contentinfo">
+	<div class="footermenu"><div class="menu-bawas-container"><ul id="menu-bawas" class="menu"><li id="menu-item-56652" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-56652"><a href="https://manhwaindo.com/dmca/" itemprop="url">DMCA</a></li>
+<li id="menu-item-59635" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59635"><a href="https://manhwaindo.com/kontak/" itemprop="url">Kontak</a></li>
+<li id="menu-item-223130" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-223130"><a href="/blog/apk/" itemprop="url">Download Apk</a></li>
+<li id="menu-item-326109" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-326109"><a href="/" aria-current="page" itemprop="url">Baca Manga</a></li>
+<li id="menu-item-326110" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-326110"><a href="/" aria-current="page" itemprop="url">Baca Komik</a></li>
+<li id="menu-item-326111" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-326111"><a href="/" aria-current="page" itemprop="url">Baca Manhwa</a></li>
+</ul></div></div>	<div class="footercopyright">
+		<div class="sosmedmrgn"></div>		<div class="socialbutton">
+	<a href="https://facebook.com/manhwaid" class="scfb" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>					</div>
+		<div class="copyright">
+			<div class="txt">
+				<p>All the comics on this website are only previews of the original comics, there may be many language errors, character names, and story lines. For the original version, please buy the comic if it's available in your city.</p>
+			</div>
+		</div>
+	</div>
+	</footer>
+</div>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/mangareader-child\/*","\/wp-content\/themes\/mangareader\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<span class="scrollToTop"><span class="fas fa-angle-up"></span></span>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/js/swiper.min.js"></script>
+<script>
+    var swiper = new Swiper('.swiper-container', {
+	 centeredSlides: true,
+      autoplay: {
+        delay: 5000,
+        disableOnInteraction: false,
+      },
+	  loop: true,
+      pagination: {
+        el: '.swiper-pagination',
+		clickable: true,
+      },
+    });
+</script>
+
+<div id="teaserbottom" style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103;">
+<div align="center"><span id="close-teaser" onclick="document.getElementById('teaserbottom').style.display = 'none';" style="cursor:pointer;display:block;"><img src="https://manhwaindo.com/wp-content/themes/mangareader/assets/img/btn_close.gif"/></span></div>
+<div class="blox kln">
+<a href="https://tapme.ink/VIPmanhwaindo" rel="nofollow noopener">
+        <img src="https://ads.gmbr.pro/mizu.gif" width="550" height="68" alt="#" />
+    </a>
+<a href="https://t.ly/manhwa" rel="nofollow noopener">
+        <img src="https://begityu.gmbr.pro/uploads/default_135/cpwun.gif" width="550" height="68" alt="#" />
+    </a>
+<br /></div>
+</div>
+<script>ts_darkmode.listen();</script>
+<!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4494601,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4494601&101" alt="myspace tracker" border="0"></a></noscript>
+<!-- Histats.com  END  -->			
+
+
+
+
+
+
+<script type="text/javascript">
+var puShown1 = false;
+var PopWidth1 = 200;
+var PopHeight1 = 100;
+var PopFocus1 = 0;
+var _Top = null;
+
+function GetWindowHeight1() {
+    var myHeight = 0;
+    if (typeof (_Top.window.innerHeight) == 'number') {
+        myHeight = _Top.window.innerHeight;
+    } else if (_Top.document.documentElement && _Top.document.documentElement.clientHeight) {
+        myHeight = _Top.document.documentElement.clientHeight;
+    } else if (_Top.document.body && _Top.document.body.clientHeight) {
+        myHeight = _Top.document.body.clientHeight;
+    }
+    return myHeight;
+}
+
+function GetWindowWidth1() {
+    var myWidth = 0;
+    if (typeof (_Top.window.innerWidth) == 'number') {
+        myWidth = _Top.window.innerWidth;
+    } else if (_Top.document.documentElement && _Top.document.documentElement.clientWidth) {
+        myWidth = _Top.document.documentElement.clientWidth;
+    } else if (_Top.document.body && _Top.document.body.clientWidth) {
+        myWidth = _Top.document.body.clientWidth;
+    }
+    return myWidth;
+}
+
+function GetWindowTop1() {
+    return (_Top.window.screenTop != undefined) ? _Top.window.screenTop : _Top.window.screenY;
+}
+
+function GetWindowLeft1() {
+    return (_Top.window.screenLeft != undefined) ? _Top.window.screenLeft : _Top.window.screenX;
+}
+
+function doOpen1(url) {
+    var popURL = "about:blank";
+    var popID = "ad_" + Math.floor(89999999 * Math.random() + 10000000);
+    var pxLeft = (GetWindowLeft1() + (GetWindowWidth1() / 1) - (PopWidth1 / 2));
+    var pxTop = (GetWindowTop1() + (GetWindowHeight1() / 1) - (PopHeight1 / 2));
+
+    if (puShown1 == true) {
+        return true;
+    }
+
+    var PopWin = _Top.window.open(popURL, popID, 'toolbar=0,scrollbars=1,location=1,statusbar=1,menubar=0,resizable=1,top=' + pxTop + ',left=' + pxLeft + ',width=' + PopWidth1 + ',height=' + PopHeight1);
+
+    if (PopWin) {
+        puShown1 = true;
+
+        if (PopFocus1 == 0) {
+            PopWin.blur();
+
+            if (navigator.userAgent.toLowerCase().indexOf("applewebkit") > -1) {
+                _Top.window.blur();
+                _Top.window.focus();
+            }
+        }
+
+        PopWin.Init = function (e) {
+            with (e) {
+                Params = e.Params;
+                Main = function () {
+                    if (typeof window.mozPaintCount != "undefined") {
+                        var x = window.open("about:blank");
+                        x.close();
+                    }
+
+                    var popURL = Params.PopURL;
+
+                    try { opener.window.focus(); }
+                    catch (err) { }
+
+                    window.location = popURL;
+                }
+
+                Main();
+            }
+        };
+
+        PopWin.Params = {
+            PopURL: url
+        }
+
+        PopWin.Init(PopWin);
+    }
+
+    return PopWin;
+}
+
+function setCookie1(name, value, time) {
+    var expires = new Date();
+    expires.setTime(expires.getTime() + time);
+    document.cookie = name + '=' + value + '; path=/;' + ' expires=' + expires.toGMTString();
+}
+
+function getCookie1(name) {
+    var cookies = document.cookie.toString().split('; ');
+    for (var n = 0; n < cookies.length; n++) {
+        var cookie = cookies[n].split('=');
+        var c_name = cookie[0];
+        var c_value = cookie[1];
+
+        if (c_name == name) {
+            return c_value;
+        }
+    }
+    return null;
+}
+
+function generateURL1() {
+    var URLs = ["https://linkfast.asia/lucky99?utm_medium=ADS&utm_source=MHI&utm_campaign=popads"];
+    return URLs[Math.floor(Math.random() * URLs.length)];
+}
+
+function initPu1() {
+    _Top = self;
+    if (top != self) {
+        try {
+            if (top.document.location.toString())
+                _Top = top;
+        } catch (err) { }
+    }
+
+    if (document.attachEvent) {
+        document.attachEvent('onclick', checkTarget);
+    } else if (document.addEventListener) {
+        document.addEventListener('click', checkTarget, false);
+    }
+}
+
+function checkTarget(e) {
+    if (getCookie1('popundr1')) return;
+
+    var event = e || window.event;
+    var target = event.target || event.srcElement;
+
+    // Telusuri hingga menemukan tag <a>
+    while (target && target.tagName !== 'A') {
+        target = target.parentNode;
+    }
+
+    if (!target || target.tagName !== 'A') return;
+
+    var link = target.getAttribute('href');
+    if (!link) return;
+
+    // Cek apakah link internal (relatif atau mengandung hostname yang sama)
+    var isInternal = link.indexOf(location.hostname) !== -1 || link.indexOf('http') !== 0;
+
+    if (isInternal) {
+        doOpen1(generateURL1());
+        setCookie1('popundr1', 1, 15 * 60 * 1000); // 15 menit
+    }
+}
+
+initPu1();
+</script>
+<script>
+jQuery.event.special.touchstart = {
+    setup: function( _, ns, handle ) {
+        this.addEventListener("touchstart", handle, { passive: !ns.includes("noPreventDefault") });
+    }
+};
+jQuery.event.special.touchmove = {
+    setup: function( _, ns, handle ) {
+        this.addEventListener("touchmove", handle, { passive: !ns.includes("noPreventDefault") });
+    }
+};
+jQuery.event.special.wheel = {
+    setup: function( _, ns, handle ){
+        this.addEventListener("wheel", handle, { passive: true });
+    }
+};
+jQuery.event.special.mousewheel = {
+    setup: function( _, ns, handle ){
+        this.addEventListener("mousewheel", handle, { passive: true });
+    }
+};
+</script>
+<link rel='stylesheet' id='ts-fontawesome-css' href='https://manhwaindo.com/wp-content/themes/mangareader/assets/css/font-awesome.min.css?ver=5.13.0' type='text/css' media='all' />
+<link rel='stylesheet' id='ts-owl-carousel-css' href='https://manhwaindo.com/wp-content/themes/mangareader/assets/css/owl.carousel.css?ver=1.0.0' type='text/css' media='all' />
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/timeago.min.js?ver=1.6.7" id="ts-timeago-js"></script>
+<script type="text/javascript" id="ts-timeago-js-after">
+/* <![CDATA[ */
+jQuery.timeago.settings.strings = {"prefixAgo":"","prefixFromNow":"","suffixAgo":"ago","suffixFromNow":"from now","seconds":"a moment","minute":"a minute","minutes":"%d minutes","hour":"an hour","hours":"%d hours","day":"a day","days":"%d days","month":"a month","months":"%d months","year":"a year","years":"%d years"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/dexie.js?ver=4.0.11" id="ts-dexie-js"></script>
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/series-history.js?ver=2.2.1" id="ts-series-history-js"></script>
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/filter.js?ver=2.2.1" id="ts-filter-js"></script>
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/search-V2.js?ver=2.2.1" id="ts-search-js"></script>
+<script type="text/javascript" src="https://manhwaindo.com/wp-content/themes/mangareader/assets/js/owl.carousel.min.js?ver=2.3.4" id="ts-owl-carousel-js"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96f22723e5d8fde3',t:'MTc1NTE5MjM0MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"rayId":"96f22723e5d8fde3","serverTiming":{"name":{"cfExtPri":true,"cfEdge":true,"cfOrigin":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}},"version":"2025.8.0","token":"8149239600a143358f01536096bfc6f4"}' crossorigin="anonymous"></script>
+</body>
+</html><!-- Cachify | https://cachify.pluginkollektiv.org
+Redis Cache @ 14.08.2025 21:12:34 --><!-- WP Fastest Cache file was created in 0.226 seconds, on August 14, 2025 @ 10:25 pm --><!-- need to refresh to see cached version -->
